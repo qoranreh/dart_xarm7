@@ -1,0 +1,8 @@
+# [13-후속1 b13f1] 표의 행 → 결과 태그 (보고 task 평가 전에 기록·커밋). 준비 (나): 새 잡 143242 (ece-agpu7) — b13 잡 142850 은 끝났으므로
+# zero-shot·t0 행을 이 잡에서 다시 잰다 (STOP1 (c)). t0 행 체크포인트 = 이 잡에서 run_dart_merge.sh 0.4 로 다시 합성한 $CK/dart_a0.4.
+# 태그에 _r2 가 생기면 (무효 → 1번 재실행) 집계가 _r2 를 쓴다.
+zero_shot=b13f1_theta0
+dart_t0=b13f1_dart_t0
+dart_t2=b13f1_dart_t2
+dart_t4=b13f1_dart_t4
+dart_t6=b13f1_dart_t6
