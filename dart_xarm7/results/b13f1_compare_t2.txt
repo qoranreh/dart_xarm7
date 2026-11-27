@@ -1,0 +1,12 @@
+전체 원소 3.35B 중 비트 단위 동일 34.5068%
+δ 상대차 ‖δ_A−δ_B‖/‖δ_A‖ 상위 5개 키:
+  1.59e+00  동일 91.32%  최대 147 ulp  ‖δ‖=0.0016  PaliGemma/img/Transformer/encoder_norm/bias (0.0M)
+  1.49e+00  동일 94.96%  최대 33682 ulp  ‖δ‖=0.028  PaliGemma/img/Transformer/encoderblock/LayerNorm_0/scale (0.0M)
+  1.49e+00  동일 96.00%  최대 33748 ulp  ‖δ‖=0.0278  PaliGemma/img/Transformer/encoderblock/LayerNorm_1/scale (0.0M)
+  1.48e+00  동일 8.35%  최대 34154 ulp  ‖δ‖=0.0614  action_out_proj/kernel (0.0M)
+  1.47e+00  동일 100.00%  최대 33426 ulp  ‖δ‖=0.0602  PaliGemma/llm/embedder/input_embedding (526.6M)
+전체 δ 상대차: 1.404e+00
+모듈별 (A 기준): ‖δ_A−δ_B‖/‖δ_A‖ | ‖δ_B‖/‖δ_A‖ | cos(δ_A, δ_B) | ‖δ_A‖ | 파라미터
+  vision  1.424 | 1.051 | 0.037 | 7.675 | 0.415B
+  vlm     1.399 | 1.007 | 0.029 | 12.43 | 2.509B
+  expert  1.385 | 1.007 | 0.048 | 7.195 | 0.430B
