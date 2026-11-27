@@ -1,0 +1,7 @@
+# [13-후속1 b13f1] STOP1 (a)(b) 시연 선택 (규칙: demo_0 부터, Panda 재생·xArm7 재타깃 둘 다 끝에서 성공하는 첫 번호) — 잡 143242.ECE-util1
+t2 N=0 failed= wall=200s
+t2 t2 demo_0: Panda 첫 성공 92 · xArm7 첫 성공 85 · 프레임 {'src_panda': 103, 'tgt_xarm7_retarget_rotclip': 103} · ±1 클립 11스텝 · env_meta 'XARM7_COLOR=white, XARM7_DYNAMICS=panda' · task 'pick up the black bowl from table center and place it on the plate' · 확인 15/15
+t4 N=1 failed=demo_0(xArm7) wall=351s
+t4 t4 demo_1: Panda 첫 성공 110 · xArm7 첫 성공 107 · 프레임 {'src_panda': 142, 'tgt_xarm7_retarget_rotclip': 142} · ±1 클립 36스텝 · env_meta 'XARM7_COLOR=white, XARM7_DYNAMICS=panda' · task 'pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate' · 확인 15/15
+t6 N=1 failed=demo_0(Panda) wall=252s
+t6 t6 demo_1: Panda 첫 성공 125 · xArm7 첫 성공 120 · 프레임 {'src_panda': 137, 'tgt_xarm7_retarget_rotclip': 137} · ±1 클립 28스텝 · env_meta 'XARM7_COLOR=white, XARM7_DYNAMICS=panda' · task 'pick up the black bowl next to the cookie box and place it on the plate' · 확인 15/15
