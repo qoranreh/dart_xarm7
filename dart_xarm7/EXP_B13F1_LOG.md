@@ -177,3 +177,9 @@
 ## 본 단계 — K = 2, 4, 6
 
 ## STOP2
+
+### 러너 수정 (2026-11-27 19:2x, 보고 task 평가 전)
+
+- 첫 실행 (18:56) 이 복원 확인에서 멈춤: `hf_ckpts END rc=1` — oneshot_src 63/63·oneshot_tgt 58/58 은 크기 일치 True, **dart_a0.5 는 HF 에 없음** (`_hf_stage/dart_a0.5` 없음).
+  HF 저장소가 73.94 → 44.63 GiB (lastModified 11-27 17:55 KST) — 루트 dart_a0.5·dart_a0.8·dart_a1.0, v1~v3/oneshot_tgt 가 빠짐 (사용자 정리로 보임).
+- b13f1 은 dart_a0.5 를 쓰지 않음 (HF 에서 쓰는 것은 oneshot_src·oneshot_tgt, t0 는 다시 합성) → 복원 확인을 repo·osmesa·uv_sync·libero_venv·theta0 rc=0 + oneshot_src·oneshot_tgt 크기 일치 True 로 바꿈. 결과·분석과 무관.

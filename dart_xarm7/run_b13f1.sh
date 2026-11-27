@@ -222,11 +222,16 @@ log "=== [b13f1] 시작 (job $PBS_JOBID, $(hostname), $GPU, XARM7_COLOR=$XARM7_C
 # ---- 준비 (나): 복원 끝 대기·확인 ----
 RS=$L/restore/status.txt
 until grep -qE "ALL_DONE|중단" "$RS" 2>/dev/null; do sleep 30; done
-for s in repo osmesa uv_sync libero_venv theta0 hf_ckpts; do
+for s in repo osmesa uv_sync libero_venv theta0; do
   grep -q " $s END rc=0 " "$RS" || stop "복원 단계 $s 실패: $(grep " $s END" "$RS" | tail -1)"
 done
 log "준비 (나) 새 잡 — 복원 완료: $(grep ALL_DONE "$RS" | tail -1 | sed 's/^[0-9-]* [0-9:]* //')"
-for n in oneshot_src oneshot_tgt dart_a0.5; do log "HF $(grep "^$n → " $L/restore/hf_ckpts.log | tail -1)"; done
+# b13f1 이 HF 에서 쓰는 것은 oneshot_src·oneshot_tgt 뿐 (t0 는 다시 합성). restore_env.sh 가 기본으로 받는 dart_a0.5 는 안 씀 —
+# 11-27 HF 정리 때 저장소에서 빠져 hf_ckpts 가 rc=1 로 끝난 경우가 있어, 필요한 두 개의 '크기 일치 True' 만 확인한다.
+for n in oneshot_src oneshot_tgt; do
+  l=$(grep "^$n → " $L/restore/hf_ckpts.log | tail -1); log "HF $l"; [[ $l == *"크기 일치 True"* ]] || stop "HF $n 받기·대조 실패"
+done
+grep -q " hf_ckpts END rc=0 " "$RS" || log "참고: 복원 hf_ckpts rc≠0 — $(grep -o "No such file or directory: '[^']*_hf_stage/[^']*'" $L/restore/hf_ckpts.log | head -1) (dart_a0.5 가 HF 에 없음, b13f1 은 안 씀)"
 for d in "$T0" "$CK/oneshot_src/pi05_libero_oneshotft/original/999" "$CK/oneshot_tgt/pi05_libero_oneshotft/original/999"; do
   [ -d "$d/params" ] || stop "체크포인트 없음 $d"; done
 
