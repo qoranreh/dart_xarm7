@@ -1,0 +1,265 @@
+{
+ "rows": {
+  "zero_shot": {
+   "tag": "b13f1_theta0",
+   "name": "zero-shot θ0 · xArm7",
+   "by_task": {
+    "t1": 34,
+    "t3": 26,
+    "t5": 12,
+    "t7": 28
+   },
+   "success": 100,
+   "rate": 50.0,
+   "cp_lo": 42.86584309068122,
+   "cp_hi": 57.134156909318776
+  },
+  "dart_t0": {
+   "tag": "b13f1_dart_t0",
+   "name": "DART 적응 t0 (α=0.4) · xArm7",
+   "by_task": {
+    "t1": 49,
+    "t3": 50,
+    "t5": 8,
+    "t7": 30
+   },
+   "success": 137,
+   "rate": 68.5,
+   "cp_lo": 61.57223022745729,
+   "cp_hi": 74.86946743454817
+  },
+  "dart_t2": {
+   "tag": "b13f1_dart_t2",
+   "name": "DART 적응 t2 (α=0.4) · xArm7",
+   "by_task": {
+    "t1": 49,
+    "t3": 42,
+    "t5": 4,
+    "t7": 34
+   },
+   "success": 129,
+   "rate": 64.5,
+   "cp_lo": 57.44138330734204,
+   "cp_hi": 71.12162222864158
+  },
+  "dart_t4": {
+   "tag": "b13f1_dart_t4",
+   "name": "DART 적응 t4 (α=0.4) · xArm7",
+   "by_task": {
+    "t1": 41,
+    "t3": 50,
+    "t5": 6,
+    "t7": 40
+   },
+   "success": 137,
+   "rate": 68.5,
+   "cp_lo": 61.57223022745729,
+   "cp_hi": 74.86946743454817
+  },
+  "dart_t6": {
+   "tag": "b13f1_dart_t6",
+   "name": "DART 적응 t6 (α=0.4) · xArm7",
+   "by_task": {
+    "t1": 20,
+    "t3": 49,
+    "t5": 1,
+    "t7": 27
+   },
+   "success": 97,
+   "rate": 48.5,
+   "cp_lo": 41.39148296150274,
+   "cp_hi": 55.6536364250813
+  }
+ },
+ "c1": {
+  "t0": {
+   "diff_pp": 18.5,
+   "ci_lo": 11.0,
+   "ci_hi": 26.5,
+   "only_a": 58,
+   "only_b": 21,
+   "mcnemar_p": 3.761512780416609e-05,
+   "by_task_pp": {
+    "t1": 30.0,
+    "t3": 48.0,
+    "t5": -8.0,
+    "t7": 4.0
+   },
+   "verdict": "지지"
+  },
+  "t2": {
+   "diff_pp": 14.5,
+   "ci_lo": 7.0,
+   "ci_hi": 22.5,
+   "only_a": 52,
+   "only_b": 23,
+   "mcnemar_p": 0.0010795155066662817,
+   "by_task_pp": {
+    "t1": 30.0,
+    "t3": 32.0,
+    "t5": -16.0,
+    "t7": 12.0
+   },
+   "verdict": "지지"
+  },
+  "t4": {
+   "diff_pp": 18.5,
+   "ci_lo": 12.0,
+   "ci_hi": 25.5,
+   "only_a": 51,
+   "only_b": 14,
+   "mcnemar_p": 4.475224849487538e-06,
+   "by_task_pp": {
+    "t1": 14.000000000000002,
+    "t3": 48.0,
+    "t5": -12.0,
+    "t7": 24.0
+   },
+   "verdict": "지지"
+  },
+  "t6": {
+   "diff_pp": -1.5,
+   "ci_lo": -8.5,
+   "ci_hi": 5.5,
+   "only_a": 32,
+   "only_b": 35,
+   "mcnemar_p": 0.8071946913670247,
+   "by_task_pp": {
+    "t1": -28.000000000000004,
+    "t3": 46.0,
+    "t5": -22.0,
+    "t7": -2.0
+   },
+   "verdict": "판단 불가"
+  }
+ },
+ "c2": {
+  "t2": {
+   "diff_pp": -4.0,
+   "ci_lo": -10.5,
+   "ci_hi": 2.5,
+   "only_a": 19,
+   "only_b": 27,
+   "mcnemar_p": 0.3019956131896606,
+   "by_task_pp": {
+    "t1": 0.0,
+    "t3": -16.0,
+    "t5": -8.0,
+    "t7": 8.0
+   },
+   "holm_p": 0.6039912263793212
+  },
+  "t4": {
+   "diff_pp": 0.0,
+   "ci_lo": -5.5,
+   "ci_hi": 5.5,
+   "only_a": 17,
+   "only_b": 17,
+   "mcnemar_p": 1.0,
+   "by_task_pp": {
+    "t1": -16.0,
+    "t3": 0.0,
+    "t5": -4.0,
+    "t7": 20.0
+   },
+   "holm_p": 1.0
+  },
+  "t6": {
+   "diff_pp": -20.0,
+   "ci_lo": -27.0,
+   "ci_hi": -13.0,
+   "only_a": 13,
+   "only_b": 53,
+   "mcnemar_p": 7.237175237417024e-07,
+   "by_task_pp": {
+    "t1": -57.99999999999999,
+    "t3": -2.0,
+    "t5": -14.000000000000002,
+    "t7": -6.0
+   },
+   "holm_p": 2.171152571225107e-06
+  }
+ },
+ "rows_map": {
+  "zero_shot": "b13f1_theta0",
+  "dart_t0": "b13f1_dart_t0",
+  "dart_t2": "b13f1_dart_t2",
+  "dart_t4": "b13f1_dart_t4",
+  "dart_t6": "b13f1_dart_t6"
+ },
+ "bundle": {
+  "mean_rate": 62.5,
+  "range_pp": 20.0,
+  "best": "t0",
+  "worst": "t6",
+  "cochran_q": 41.5796178343949,
+  "cochran_p": 4.926889082377054e-09,
+  "all_c1_supported": false,
+  "judgment": "민감 (H2)"
+ },
+ "modules": {
+  "t2": {
+   "vision": {
+    "ratio": 1.051,
+    "cos": 0.037
+   },
+   "vlm": {
+    "ratio": 1.007,
+    "cos": 0.029
+   },
+   "expert": {
+    "ratio": 1.007,
+    "cos": 0.048
+   },
+   "all": {
+    "ratio": 1.0169384606000813,
+    "cos": 0.03450483812680662
+   }
+  },
+  "t4": {
+   "vision": {
+    "ratio": 1.06,
+    "cos": 0.021
+   },
+   "vlm": {
+    "ratio": 1.059,
+    "cos": 0.013
+   },
+   "expert": {
+    "ratio": 1.059,
+    "cos": 0.045
+   },
+   "all": {
+    "ratio": 1.059222217273432,
+    "cos": 0.02102410311802943
+   }
+  },
+  "t6": {
+   "vision": {
+    "ratio": 1.069,
+    "cos": 0.024
+   },
+   "vlm": {
+    "ratio": 1.053,
+    "cos": 0.016
+   },
+   "expert": {
+    "ratio": 1.032,
+    "cos": 0.038
+   },
+   "all": {
+    "ratio": 1.052522334956411,
+    "cos": 0.02201496387620942
+   }
+  }
+ },
+ "demos": "# [13-후속1 b13f1] STOP1 (a)(b) 시연 선택 (규칙: demo_0 부터, Panda 재생·xArm7 재타깃 둘 다 끝에서 성공하는 첫 번호) — 잡 143242.ECE-util1\nt2 N=0 failed= wall=200s\nt2 t2 demo_0: Panda 첫 성공 92 · xArm7 첫 성공 85 · 프레임 {'src_panda': 103, 'tgt_xarm7_retarget_rotclip': 103} · ±1 클립 11스텝 · env_meta 'XARM7_COLOR=white, XARM7_DYNAMICS=panda' · task 'pick up the black bowl from table center and place it on the plate' · 확인 15/15\nt4 N=1 failed=demo_0(xArm7) wall=351s\nt4 t4 demo_1: Panda 첫 성공 110 · xArm7 첫 성공 107 · 프레임 {'src_panda': 142, 'tgt_xarm7_retarget_rotclip': 142} · ±1 클립 36스텝 · env_meta 'XARM7_COLOR=white, XARM7_DYNAMICS=panda' · task 'pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate' · 확인 15/15\nt6 N=1 failed=demo_0(Panda) wall=252s\nt6 t6 demo_1: Panda 첫 성공 125 · xArm7 첫 성공 120 · 프레임 {'src_panda': 137, 'tgt_xarm7_retarget_rotclip': 137} · ±1 클립 28스텝 · env_meta 'XARM7_COLOR=white, XARM7_DYNAMICS=panda' · task 'pick up the black bowl next to the cookie box and place it on the plate' · 확인 15/15\n",
+ "method": {
+  "bootstrap": "task 층화 짝 부트스트랩 (각 task 안에서 50쌍 복원추출), 10000회, 비교마다 default_rng(0), 백분위 2.5·97.5",
+  "mcnemar": "엇갈린 쌍 이항 검정 (p=0.5) 양측 정확",
+  "holm": "② 의 McNemar p 3개에 Holm",
+  "cochran": "200쌍 × 4조건 (t0 t2 t4 t6), 자유도 3",
+  "ci_rate": "Clopper–Pearson 95%",
+  "generated": "2026-11-28 13:12:02"
+ }
+}
