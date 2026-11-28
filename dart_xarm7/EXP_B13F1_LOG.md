@@ -281,4 +281,5 @@
 ## 정리 (2026-11-28)
 
 - 결과 페이지 (아티팩트, 비공개): https://claude.ai/artifact/5R5hqkPcYqXMLbP1KTTNjf — 판정, 성공률·네 DART 범위 그림, 짝 비교 ①②, 적응 task 별 재료 (시연·FT loss·δ), 예상 대조, 보고 task ep0 영상 20개.
-- 남은 일: `/dev/shm/introai34_dart_143242` 정리와 잡 exit (사용자 확인 후), git push (로그인 노드).
+- 11-28 14:3x 사용자 지시 "Shm 지우고 잡 끝내줘": 러너·평가 로그 묶음 → HF `b13f1/logs_job143242/b13f1_logs_job143242.tar.gz` 1/1 크기 일치 True (159KB),
+  `/dev/shm/introai34_dart_143242` (91G) 삭제 (/dev/shm 여유 363G → 453G), 잡 143242 종료. 남은 일: git push (로그인 노드).
