@@ -1,0 +1,7 @@
+tag=b12g_cal_all_w4
+cond=v0 XARM7_COLOR=white XARM7_DYNAMICS=panda
+server=serve_ecg config=pi05_libero dir=/var/tmp/pbs.143760.ECE-util1/dart/ckpts/dart_a0.4 args=--seed 0 --clf /home/introai34/hayeon/dart_xarm7/results/b12_clf_final.npz --w 4 --t-max 1.0
+client=eval_xarm7_chunks robot=XArm7 suite=libero_spatial tasks=0 2 4 6 trials=50 nclient=5 seed=7 videos=default(ep0) MESA_SHADER_CACHE_DIR=local
+note=식 all w=4
+job=143760.ECE-util1 host=ece-agpu4 gpu=NVIDIA A100-SXM4-80GB start=2026-11-29 22:53:20
+end=2026-11-29 23:27:46 wall=2066s rc=0
