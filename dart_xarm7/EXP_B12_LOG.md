@@ -231,3 +231,5 @@ XLA 가 모델 쪽 연산을 다르게 묶어 bf16 반올림이 몇 군데 달�
 | `/dev/shm` | – | 02:12~02:17 100% (hf-xet 캐시), 12:30 θ0 params 삭제 | 없음 (다른 사용자 영향은 확인 불가) |
 
 남은 것: `git push` (로그인 노드), `/dev/shm/introai34_dart_143760` (약 16G) 는 잡을 끝낼 때 `rm -rf`.
+
+- 결과 페이지 (아티팩트, 비공개): https://claude.ai/artifact/JAN4Zzi59iJDpMLDkHXwE2 — 판정·주 지표, 판정에 쓴 숫자 (5-폴드·task 하나 빼기), t_call 별·노이즈 수준별 AUC, 데이터, 전체 표, STOP1, 계획과 달라진 점, 다음 단계 제안.
