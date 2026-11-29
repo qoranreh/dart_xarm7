@@ -184,3 +184,5 @@ STOP1 (싼 확인) → 보정 task 에서 식·w 고르기 → 보고 task 본 �
 그 밖은 프롬프트 그대로 (후보 6개, 선택 규칙, 판정 기준, 무효 재실행 없음).
 
 남은 것: `git push` (로그인 노드), `/dev/shm/introai34_dart_143760` (약 16G) 는 잡을 끝낼 때 `rm -rf`.
+
+- 결과 페이지 (아티팩트, 비공개): https://claude.ai/artifact/874YsFgy3uPT1SdvTuKMCd — 판정·차이, task 별 전후, 보정 task 후보, t7 단서 (사후), STOP1 확인, 다음 단계 제안.
