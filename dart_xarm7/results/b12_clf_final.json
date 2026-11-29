@@ -1,0 +1,639 @@
+{
+ "config": {
+  "D": 128,
+  "HEADS": 4,
+  "NBLOCK": 4,
+  "MLP_MULT": 4,
+  "H": 10,
+  "ADIM": 7,
+  "HIST": 40,
+  "lr": 0.0003,
+  "wd": 0.01,
+  "batch": 512,
+  "max_steps": 20000,
+  "eval_every": 1000,
+  "val_frac": 0.1,
+  "val_batches": 8,
+  "seed": 0,
+  "noise": "t~U(0,1), eps~N(0,I), x_t=(1-t)x0+t*eps (t=1 노이즈)",
+  "labels": "B(성공 에피소드의 묶음)=1, A(모든 묶음)=0",
+  "tags": [
+   "b12_cal_dart_rep1",
+   "b12_cal_dart_rep2"
+  ],
+  "n_params_chunk": 828801,
+  "eligible_tasks": [
+   0,
+   4
+  ],
+  "job": "143760.ECE-util1"
+ },
+ "runs": [
+  {
+   "name": "fold0",
+   "mode": "chunk",
+   "seed": 0,
+   "n_params": 828801,
+   "train_groups": 144,
+   "val_groups": 16,
+   "A_train": 7413,
+   "B_train": 4685,
+   "A_val": 723,
+   "B_val": 591,
+   "tasks_A": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "val_tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "best_step": 16000,
+   "best_val_loss": 0.69207,
+   "final_train_loss": 0.67119,
+   "sec": 99.8
+  },
+  {
+   "name": "fold1",
+   "mode": "chunk",
+   "seed": 0,
+   "n_params": 828801,
+   "train_groups": 144,
+   "val_groups": 16,
+   "A_train": 7507,
+   "B_train": 4603,
+   "A_val": 862,
+   "B_val": 466,
+   "tasks_A": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "val_tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "best_step": 18000,
+   "best_val_loss": 0.67454,
+   "final_train_loss": 0.66928,
+   "sec": 40.2
+  },
+  {
+   "name": "fold2",
+   "mode": "chunk",
+   "seed": 0,
+   "n_params": 828801,
+   "train_groups": 144,
+   "val_groups": 16,
+   "A_train": 7141,
+   "B_train": 4633,
+   "A_val": 914,
+   "B_val": 518,
+   "tasks_A": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "val_tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "best_step": 3000,
+   "best_val_loss": 0.68326,
+   "final_train_loss": 0.67285,
+   "sec": 40.1
+  },
+  {
+   "name": "fold3",
+   "mode": "chunk",
+   "seed": 0,
+   "n_params": 828801,
+   "train_groups": 144,
+   "val_groups": 16,
+   "A_train": 7453,
+   "B_train": 4549,
+   "A_val": 780,
+   "B_val": 516,
+   "tasks_A": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "val_tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "best_step": 17000,
+   "best_val_loss": 0.67395,
+   "final_train_loss": 0.66957,
+   "sec": 40.1
+  },
+  {
+   "name": "fold4",
+   "mode": "chunk",
+   "seed": 0,
+   "n_params": 828801,
+   "train_groups": 144,
+   "val_groups": 16,
+   "A_train": 7338,
+   "B_train": 4698,
+   "A_val": 753,
+   "B_val": 489,
+   "tasks_A": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "val_tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "best_step": 17000,
+   "best_val_loss": 0.67866,
+   "final_train_loss": 0.67175,
+   "sec": 40.2
+  },
+  {
+   "name": "loto_t0",
+   "mode": "chunk",
+   "seed": 0,
+   "n_params": 828801,
+   "train_groups": 135,
+   "val_groups": 15,
+   "A_train": 7008,
+   "B_train": 4720,
+   "A_val": 841,
+   "B_val": 445,
+   "tasks_A": [
+    2,
+    4,
+    6
+   ],
+   "tasks_B": [
+    2,
+    4,
+    6
+   ],
+   "val_tasks_B": [
+    2,
+    4,
+    6
+   ],
+   "best_step": 9000,
+   "best_val_loss": 0.67258,
+   "final_train_loss": 0.67734,
+   "sec": 40.2
+  },
+  {
+   "name": "loto_t4",
+   "mode": "chunk",
+   "seed": 0,
+   "n_params": 828801,
+   "train_groups": 135,
+   "val_groups": 15,
+   "A_train": 6162,
+   "B_train": 4666,
+   "A_val": 628,
+   "B_val": 540,
+   "tasks_A": [
+    0,
+    2,
+    6
+   ],
+   "tasks_B": [
+    0,
+    2,
+    6
+   ],
+   "val_tasks_B": [
+    0,
+    2,
+    6
+   ],
+   "best_step": 17000,
+   "best_val_loss": 0.67916,
+   "final_train_loss": 0.6793,
+   "sec": 40.2
+  },
+  {
+   "name": "hist_fold0",
+   "mode": "hist",
+   "seed": 0,
+   "n_params": 832769,
+   "train_groups": 144,
+   "val_groups": 16,
+   "A_train": 7413,
+   "B_train": 4685,
+   "A_val": 723,
+   "B_val": 591,
+   "tasks_A": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "val_tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "best_step": 1000,
+   "best_val_loss": 0.68593,
+   "final_train_loss": 0.5671,
+   "sec": 162.3
+  },
+  {
+   "name": "hist_fold1",
+   "mode": "hist",
+   "seed": 0,
+   "n_params": 832769,
+   "train_groups": 144,
+   "val_groups": 16,
+   "A_train": 7507,
+   "B_train": 4603,
+   "A_val": 862,
+   "B_val": 466,
+   "tasks_A": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "val_tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "best_step": 1000,
+   "best_val_loss": 0.65145,
+   "final_train_loss": 0.5555,
+   "sec": 108.8
+  },
+  {
+   "name": "hist_fold2",
+   "mode": "hist",
+   "seed": 0,
+   "n_params": 832769,
+   "train_groups": 144,
+   "val_groups": 16,
+   "A_train": 7141,
+   "B_train": 4633,
+   "A_val": 914,
+   "B_val": 518,
+   "tasks_A": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "val_tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "best_step": 1000,
+   "best_val_loss": 0.77396,
+   "final_train_loss": 0.5759,
+   "sec": 108.8
+  },
+  {
+   "name": "hist_fold3",
+   "mode": "hist",
+   "seed": 0,
+   "n_params": 832769,
+   "train_groups": 144,
+   "val_groups": 16,
+   "A_train": 7453,
+   "B_train": 4549,
+   "A_val": 780,
+   "B_val": 516,
+   "tasks_A": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "val_tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "best_step": 1000,
+   "best_val_loss": 0.67009,
+   "final_train_loss": 0.55855,
+   "sec": 108.8
+  },
+  {
+   "name": "hist_fold4",
+   "mode": "hist",
+   "seed": 0,
+   "n_params": 832769,
+   "train_groups": 144,
+   "val_groups": 16,
+   "A_train": 7338,
+   "B_train": 4698,
+   "A_val": 753,
+   "B_val": 489,
+   "tasks_A": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "val_tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "best_step": 3000,
+   "best_val_loss": 0.63928,
+   "final_train_loss": 0.56969,
+   "sec": 108.5
+  },
+  {
+   "name": "histchunk_fold0",
+   "mode": "hist+chunk",
+   "seed": 0,
+   "n_params": 835073,
+   "train_groups": 144,
+   "val_groups": 16,
+   "A_train": 7413,
+   "B_train": 4685,
+   "A_val": 723,
+   "B_val": 591,
+   "tasks_A": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "val_tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "best_step": 1000,
+   "best_val_loss": 0.69151,
+   "final_train_loss": 0.56564,
+   "sec": 198.9
+  },
+  {
+   "name": "histchunk_fold1",
+   "mode": "hist+chunk",
+   "seed": 0,
+   "n_params": 835073,
+   "train_groups": 144,
+   "val_groups": 16,
+   "A_train": 7507,
+   "B_train": 4603,
+   "A_val": 862,
+   "B_val": 466,
+   "tasks_A": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "val_tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "best_step": 1000,
+   "best_val_loss": 0.66441,
+   "final_train_loss": 0.55628,
+   "sec": 144.8
+  },
+  {
+   "name": "histchunk_fold2",
+   "mode": "hist+chunk",
+   "seed": 0,
+   "n_params": 835073,
+   "train_groups": 144,
+   "val_groups": 16,
+   "A_train": 7141,
+   "B_train": 4633,
+   "A_val": 914,
+   "B_val": 518,
+   "tasks_A": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "val_tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "best_step": 1000,
+   "best_val_loss": 0.72155,
+   "final_train_loss": 0.5742,
+   "sec": 144.8
+  },
+  {
+   "name": "histchunk_fold3",
+   "mode": "hist+chunk",
+   "seed": 0,
+   "n_params": 835073,
+   "train_groups": 144,
+   "val_groups": 16,
+   "A_train": 7453,
+   "B_train": 4549,
+   "A_val": 780,
+   "B_val": 516,
+   "tasks_A": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "val_tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "best_step": 1000,
+   "best_val_loss": 0.64933,
+   "final_train_loss": 0.55995,
+   "sec": 144.8
+  },
+  {
+   "name": "histchunk_fold4",
+   "mode": "hist+chunk",
+   "seed": 0,
+   "n_params": 835073,
+   "train_groups": 144,
+   "val_groups": 16,
+   "A_train": 7338,
+   "B_train": 4698,
+   "A_val": 753,
+   "B_val": 489,
+   "tasks_A": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "val_tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "best_step": 2000,
+   "best_val_loss": 0.64266,
+   "final_train_loss": 0.56554,
+   "sec": 144.8
+  },
+  {
+   "name": "final",
+   "mode": "chunk",
+   "seed": 0,
+   "n_params": 828801,
+   "train_groups": 180,
+   "val_groups": 20,
+   "A_train": 9253,
+   "B_train": 5777,
+   "A_val": 968,
+   "B_val": 660,
+   "tasks_A": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "val_tasks_B": [
+    0,
+    2,
+    4,
+    6
+   ],
+   "best_step": 20000,
+   "best_val_loss": 0.67405,
+   "final_train_loss": 0.67197,
+   "sec": 40.3
+  }
+ ]
+}
