@@ -12,6 +12,8 @@
           v_t[..., :7] ← v_t[..., :7] + δv
       시간 방향: time=1 이 노이즈, 0 이 행동, dt = −1/num_steps (num_steps 10 그대로) → x 는 ℓ 이 커지는 쪽으로 밀린다.
   A3. --seed (기본 0 = serve_ckpt.py 와 같음): 정책을 만든 뒤 policy._rng = jax.random.key(seed).
+  A4. [12] 2단계 --t-max <float> (기본 1.0): time 이 t-max 보다 큰 디노이징 걸음은 δv = 0 (time ≤ t-max + 1e-4 인 걸음에만 가이던스).
+      1.0 = 10걸음 전부 (식 all, 1단계 그대로), 0.5 = time 0.5·0.4·0.3·0.2·0.1 의 5걸음만 (식 low). 계수·상한·앞 7칸은 그대로.
   --clf 없이 띄우면 _sample_actions 는 원본 그대로라 "actions" 가 serve_ckpt.py 와 같다 (--selftest 의 1번).
 
   cd $DART_REPO && .venv/bin/python ~/hayeon/dart_xarm7/serve_ecg.py --config pi05_libero --dir <ckpt> --port 9100 [--seed 1] [--clf <npz> --w 1.0]
@@ -57,10 +59,11 @@ class Args:
     seed: int = 0
     clf: str | None = None      # ecg_clf.py 가 저장한 npz. 없으면 가이던스 꺼짐
     w: float = 0.0
+    t_max: float = 1.0          # [12] 2단계: 디노이징 걸음의 time 이 이 값보다 크면 그 걸음의 δv = 0 (기본 1.0 = 10걸음 전부, 1단계와 같음)
     selftest: str | None = None  # 지정하면 서버를 띄우지 않고 단위 시험 결과를 이 json 에 쓴다
 
 
-def _sample_ecg(self, rng, observation, *, num_steps=10, noise=None, clf=None, w=0.0):
+def _sample_ecg(self, rng, observation, *, num_steps=10, noise=None, clf=None, w=0.0, t_max=1.0):
     """Pi0.sample_actions (openpi models/pi0.py) 복사본. 다른 곳은 (가) 가이던스 블록과 (나) 걸음별 기록 diag 뿐. → (x_0, diag)"""
     observation = _model.preprocess_observation(None, observation, train=False)
     # note that we use the convention more common in diffusion literature, where t=1 is noise and t=0 is the target
@@ -110,9 +113,11 @@ def _sample_ecg(self, rng, observation, *, num_steps=10, noise=None, clf=None, w
         nd = jnp.sqrt(jnp.sum(jnp.square(dv), axis=(1, 2), keepdims=True))
         scale = jnp.minimum(1.0, CAP * nv / jnp.maximum(nd, 1e-12))
         dv = dv * scale
+        on = time <= t_max + 1e-4  # --t-max: time ≤ t_max + 1e-4 인 걸음에만 가이던스 (기본 1.0 이면 항상 참)
+        dv = jnp.where(on, dv, 0.0)
         v_t = v_t.at[..., :ADIM].add(dv.astype(v_t.dtype))
         # ---- (나) 기록 (batch 0): ‖v7‖, 상한 적용 뒤 ‖δv‖, 상한이 걸렸는지 ----
-        diag = diag.at[k].set(jnp.stack([nv[0, 0, 0], nd[0, 0, 0] * scale[0, 0, 0], (scale[0, 0, 0] < 1.0).astype(jnp.float32)]))
+        diag = diag.at[k].set(jnp.stack([nv[0, 0, 0], nd[0, 0, 0] * scale[0, 0, 0] * on, ((scale[0, 0, 0] < 1.0) & on).astype(jnp.float32)]))
 
         return x_t + dt * v_t, time + dt, k + 1, diag
 
@@ -125,21 +130,21 @@ def _sample_ecg(self, rng, observation, *, num_steps=10, noise=None, clf=None, w
     return x_0, diag
 
 
-def sample_actions_ecg(self, rng, observation, *, num_steps=10, noise=None, clf=None, w=0.0):
-    return _sample_ecg(self, rng, observation, num_steps=num_steps, noise=noise, clf=clf, w=w)[0]
+def sample_actions_ecg(self, rng, observation, *, num_steps=10, noise=None, clf=None, w=0.0, t_max=1.0):
+    return _sample_ecg(self, rng, observation, num_steps=num_steps, noise=noise, clf=clf, w=w, t_max=t_max)[0]
 
 
-def sample_actions_ecg_diag(self, rng, observation, *, num_steps=10, noise=None, clf=None, w=0.0):
-    return _sample_ecg(self, rng, observation, num_steps=num_steps, noise=noise, clf=clf, w=w)
+def sample_actions_ecg_diag(self, rng, observation, *, num_steps=10, noise=None, clf=None, w=0.0, t_max=1.0):
+    return _sample_ecg(self, rng, observation, num_steps=num_steps, noise=noise, clf=clf, w=w, t_max=t_max)
 
 
-def set_guidance(policy, clf: dict, w: float) -> None:
+def set_guidance(policy, clf: dict, w: float, t_max: float = 1.0) -> None:
     """policy (openpi Policy) 의 샘플러를 가이던스 버전으로 갈아 끼운다."""
     model = policy._model
     type(model).sample_actions_ecg = sample_actions_ecg
     type(model).sample_actions_ecg_diag = sample_actions_ecg_diag  # 단위 시험용 (걸음별 기록)
     policy._sample_actions = nnx_utils.module_jit(model.sample_actions_ecg)
-    policy._sample_kwargs = {**policy._sample_kwargs, "clf": jax.tree.map(jnp.asarray, clf), "w": jnp.float32(w)}
+    policy._sample_kwargs = {**policy._sample_kwargs, "clf": jax.tree.map(jnp.asarray, clf), "w": jnp.float32(w), "t_max": jnp.float32(t_max)}
 
 
 class EcgPolicy(_base_policy.BasePolicy):
@@ -173,8 +178,8 @@ def build(args: Args) -> EcgPolicy:
     if args.clf:
         clf = ecg_clf.load_npz(args.clf)
         assert "in" in clf and "hist_in" not in clf, "가이던스에는 mode=chunk 분류기만 쓴다"
-        set_guidance(policy, clf, args.w)
-        logging.info("ECG guidance ON: clf=%s (%d params) w=%s", args.clf, ecg_clf.n_params(clf), args.w)
+        set_guidance(policy, clf, args.w, args.t_max)
+        logging.info("ECG guidance ON: clf=%s (%d params) w=%s t_max=%s", args.clf, ecg_clf.n_params(clf), args.w, args.t_max)
     else:
         logging.info("ECG guidance OFF (sample_actions 원본)")
     return EcgPolicy(policy)
@@ -281,8 +286,8 @@ def main(args: Args) -> None:
         t0 = time.time()
         policy.infer(dummy)
         logging.info("warmup infer %d: %.2fs", i, time.time() - t0)
-    logging.info("Serving config=%s dir=%s on port %d (host %s) seed=%d clf=%s w=%s", args.config, args.dir, args.port,
-                 socket.gethostname(), args.seed, args.clf, args.w)
+    logging.info("Serving config=%s dir=%s on port %d (host %s) seed=%d clf=%s w=%s t_max=%s", args.config, args.dir, args.port,
+                 socket.gethostname(), args.seed, args.clf, args.w, args.t_max)
     websocket_policy_server.WebsocketPolicyServer(policy=policy, host="0.0.0.0", port=args.port, metadata=policy.metadata).serve_forever()
 
 
