@@ -1,0 +1,1 @@
+{"tag": "b12_s1_save_t0", "robot": "XArm7", "task_id": 0, "episode": 1, "task": "pick up the black bowl between the plate and the ramekin and place it on the plate", "success": true, "steps": 70, "sec": 35.3, "error": null, "ik_pos_err": 8.599304253577216e-07, "xarm7_color": "white", "xarm7_dynamics": "panda"}

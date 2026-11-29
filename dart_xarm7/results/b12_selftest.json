@@ -1,0 +1,83 @@
+{
+ "config": "pi05_libero",
+ "dir": "/var/tmp/pbs.143760.ECE-util1/dart/ckpts/dart_a0.4",
+ "job": "143760.ECE-util1",
+ "host": "ece-agpu4",
+ "t1_max_diff_actions": 0.0,
+ "t1_pass": true,
+ "t2_max_diff_roundtrip": 0.0,
+ "t2_shape": [
+  10,
+  7
+ ],
+ "t2_pass": true,
+ "t5_ms_off": 54.65747648850083,
+ "t3_max_diff_actions": 0.04594494039362673,
+ "t3_max_diff_norm": 0.045954108238220215,
+ "t3_bf16_pass_1e-4": false,
+ "t5_ms_on": 56.95315496996045,
+ "t5_ratio": 1.042001179508216,
+ "t4_wins": 10,
+ "t4_dim0_mean_off_on": [
+  [
+   -0.54168,
+   -0.35251
+  ],
+  [
+   -0.80669,
+   -0.7108
+  ],
+  [
+   -0.45888,
+   -0.3192
+  ],
+  [
+   -0.8013,
+   -0.69294
+  ],
+  [
+   -0.60814,
+   -0.35956
+  ],
+  [
+   -0.15722,
+   0.02859
+  ],
+  [
+   -0.29132,
+   -0.05882
+  ],
+  [
+   -0.66106,
+   -0.48547
+  ],
+  [
+   -0.48584,
+   -0.16998
+  ],
+  [
+   -0.65074,
+   -0.47725
+  ]
+ ],
+ "t4_max_dv_minus_cap": 1.9073486323684108e-07,
+ "t4_capped_frac": 0.32,
+ "t4_capped_frac_by_step": [
+  1.0,
+  1.0,
+  1.0,
+  0.2,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "t4_diag_vs_served_max_diff": 0.0,
+ "t4_pass": true,
+ "t3_fp32_max_diff_norm": 0.0,
+ "t3_criterion": "fp32 \uac00\uc911\uce58\uc5d0\uc11c w=0 vs \uc6d0\ubcf8 \ucc28\uc774 = 0 (\uc0ac\uc6a9\uc790 \uc2b9\uc778 2026-11-29; \uc6d0\ub798 \uae30\uc900 bf16 \u2264 1e-4 \ub294 t3_bf16_pass_1e-4)",
+ "t3_pass": true,
+ "pass_all": true
+}
