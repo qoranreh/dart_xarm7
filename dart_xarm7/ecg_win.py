@@ -105,17 +105,21 @@ def fit(out, name, D, groups, L, logs, mode="chunk"):
 _F = {}
 
 
-def score(p, X, t, seed=A.EPS_SEED):
-    """ℓ_φ(x_t, t), x_t = (1−t)·x_0 + t·ε. ε 는 지점마다 시드 고정 1개 (변형마다 그 길이로; 모든 t·모델에서 같은 ε)."""
+def score(p, X, t, idx=None, seed=A.EPS_SEED):
+    """ℓ_φ(x_t, t), x_t = (1−t)·x_0 + t·ε. ε 는 배열 X 전체에 대해 default_rng(12) 로 한 번 뽑고 idx 로 고른다 (ecg_auc.py 와 같음:
+    지점마다 ε 하나, 폴드·task 하나 빼기·t 가 달라도 같은 ε). 11-30 21:08 이전에는 폴드마다 부분 배열로 따로 뽑았음 (STOP1 첫 실행) → 고침."""
     import jax
     if "f" not in _F:
         _F["f"] = jax.jit(C.apply)
-    eps = np.random.default_rng(seed).standard_normal(X.shape).astype(np.float32)
-    n = len(X)
-    out = np.empty(n, np.float32)
-    for s in range(0, n, 4096):
-        e = slice(s, min(n, s + 4096))
-        out[e] = np.asarray(_F["f"](p, (1.0 - t) * X[e] + t * eps[e], np.full(e.stop - e.start, t, np.float32)))
+    k = (id(X), X.shape, seed)
+    if _F.get("eps_key") != k:
+        _F["eps_key"], _F["eps"] = k, np.random.default_rng(seed).standard_normal(X.shape).astype(np.float32)
+    idx = np.arange(len(X)) if idx is None else idx
+    Xs, Es = X[idx], _F["eps"][idx]
+    out = np.empty(len(idx), np.float32)
+    for s in range(0, len(idx), 4096):
+        e = slice(s, min(len(idx), s + 4096))
+        out[e] = np.asarray(_F["f"](p, (1.0 - t) * Xs[e] + t * Es[e], np.full(e.stop - e.start, t, np.float32)))
     return out
 
 
@@ -169,7 +173,7 @@ def stop1(a):
     for f in range(C.NFOLD):
         p = fit(out, f"repro_fold{f}", d, [g for g in groups if fold[g] != f], 10, logs)
         idx = np.flatnonzero(cf == f)
-        s[idx] = score(p, d["X"][idx], 0.1)
+        s[idx] = score(p, d["X"], 0.1, idx)
     Wd = {"task": d["task"], "success": d["success"], "group": d["group"], "ep": d["ep"], "ep_task": d["ep_task"]}
     med = {k: float(np.median(d["ep_steps"][(d["ep_task"] == k) & d["ep_success"]])) for k in sorted(set(d["ep_task"].tolist()))}
     cm = d["t_call"] < np.array([med[int(k)] for k in d["task"]])
@@ -212,7 +216,7 @@ def stop1(a):
     for f in range(C.NFOLD):
         p = fit(out, f"shuffle_E50_fold{f}", Dsh, [g for g in groups if fold[g] != f], 50, logs)
         idx = np.flatnonzero(cfw == f)
-        s[idx] = score(p, W["X"]["E50"][idx], 0.1)
+        s[idx] = score(p, W["X"]["E50"], 0.1, idx)
     Bw = Boot(Wsh)
     pt = {k: Bw.task(Wsh, s, cmw, k) for k in JUDGE_TASKS}
     mb = np.nanmean(np.stack([pt[k][1] for k in JUDGE_TASKS]), axis=0)
@@ -254,12 +258,12 @@ def main(a):
             p = fit(out, f"{v}_fold{f}", D, [g for g in groups if fold[g] != f], L, logs)
             idx = np.flatnonzero(cfw == f)
             for t in TS:
-                cv[t][idx] = score(p, W["X"][v][idx], t)
+                cv[t][idx] = score(p, W["X"][v], t, idx)
         for k in JUDGE_TASKS:
             p = fit(out, f"{v}_loto_t{k}", D, [g for g in groups if g // 1000 != k], L, logs)
             idx = np.flatnonzero(W["task"] == k)
             for t in TS:
-                lo[t][idx] = score(p, W["X"][v][idx], t)
+                lo[t][idx] = score(p, W["X"][v], t, idx)
         finals[v] = fit(out, f"{v}_final", D, groups, L, logs)
         S[v] = {"cv": cv, "loto": lo}
     # AUC 와 부트스트랩 (모든 변형이 같은 재표본)
