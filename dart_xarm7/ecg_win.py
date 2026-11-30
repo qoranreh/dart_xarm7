@@ -159,6 +159,45 @@ def common_mask(W, med):
 
 
 # ---------------------------------------------------------------- STOP1
+def shuffle_auc(out, W, fold, groups, cmw, seed, logs):
+    """에피소드 단위 라벨을 task 안에서 섞어 (default_rng(seed), task 별 성공 수 유지) E50 5-폴드 → 공통 구간 AUC (t=0.1, t0·t4 평균) 와 CI."""
+    rng = np.random.default_rng(seed)
+    sh = W["ep_success"].copy()
+    for k in sorted(set(W["ep_task"].tolist())):
+        ix = np.flatnonzero(W["ep_task"] == k)
+        sh[ix] = sh[rng.permutation(ix)]
+    Dsh = as_train(W, "E50", success=sh)
+    Wsh = dict(W, ep_success=sh, success=sh[W["ep"]])
+    cfw = np.array([fold[int(g)] for g in W["group"][W["ep"]]])
+    s = np.full(len(W["ep"]), np.nan, np.float32)
+    pre = "shuffle_E50" if seed == 0 else f"shuffle{seed}_E50"
+    for f in range(C.NFOLD):
+        p = fit(out, f"{pre}_fold{f}", Dsh, [g for g in groups if fold[g] != f], 50, logs)
+        idx = np.flatnonzero(cfw == f)
+        s[idx] = score(p, W["X"]["E50"], 0.1, idx)
+    Bw = Boot(Wsh)
+    pt = {k: Bw.task(Wsh, s, cmw, k) for k in JUDGE_TASKS}
+    mb = np.nanmean(np.stack([pt[k][1] for k in JUDGE_TASKS]), axis=0)
+    return {"seed": seed, "per_task": {k: [pt[k][0]] + ci(pt[k][1]) for k in JUDGE_TASKS}, "mean": float(np.mean([pt[k][0] for k in JUDGE_TASKS])), "ci": ci(mb),
+            "label_changed_eps": int((sh != W["ep_success"]).sum()),
+            "shuffled_success_eps_by_task": {int(k): int(sh[W["ep_task"] == k].sum()) for k in sorted(set(W["ep_task"].tolist()))}}
+
+
+def shuffle_more(a):
+    """기록용 (사용자 승인 11-30): 라벨 섞기를 다른 시드로 더 돌려 0.50 근처에 모이는지 본다 → results/b12w_shuffle.json"""
+    out = pathlib.Path(a.out)
+    d = C.load_tags(CAL_TAGS)
+    fold = C.make_folds(d)
+    W = windows(d)
+    cmw, logs, R = common_mask(W, MED_CAL), [], []
+    for seed in a.seeds:
+        r = shuffle_auc(out, W, fold, sorted(fold), cmw, seed, logs)
+        R.append(r)
+        print(f"SHUFFLE seed {seed}: {r['mean']:.3f} [{r['ci'][0]:.3f}, {r['ci'][1]:.3f}] | t0 {r['per_task'][0][0]:.3f} t4 {r['per_task'][4][0]:.3f} | 라벨 바뀐 에피소드 {r['label_changed_eps']}", flush=True)
+    json.dump({"runs": R, "job": os.environ.get("PBS_JOBID", "")}, open(RES / "b12w_shuffle.json", "w"), indent=1, ensure_ascii=False,
+              default=lambda o: o.item() if hasattr(o, "item") else str(o))
+
+
 def stop1(a):
     out = pathlib.Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
@@ -204,24 +243,7 @@ def stop1(a):
     R["s3_e50_partial_points_eval"] = int((W["e50_partial"] & cmw).sum())
     R["s3_pass"] = all(R["s3_counts_eval"][k]["success_eps"] >= C.MIN_EP and R["s3_counts_eval"][k]["fail_eps"] >= C.MIN_EP for k in JUDGE_TASKS)
     # 4. 새는 곳: 에피소드 단위로 라벨을 task 안에서 섞어 E50 5-폴드
-    rng = np.random.default_rng(0)
-    sh = W["ep_success"].copy()
-    for k in sorted(set(W["ep_task"].tolist())):
-        ix = np.flatnonzero(W["ep_task"] == k)
-        sh[ix] = sh[rng.permutation(ix)]
-    Dsh = as_train(W, "E50", success=sh)
-    Wsh = dict(W, ep_success=sh, success=sh[W["ep"]])
-    cfw = np.array([fold[int(g)] for g in W["group"][W["ep"]]])
-    s = np.full(len(W["ep"]), np.nan, np.float32)
-    for f in range(C.NFOLD):
-        p = fit(out, f"shuffle_E50_fold{f}", Dsh, [g for g in groups if fold[g] != f], 50, logs)
-        idx = np.flatnonzero(cfw == f)
-        s[idx] = score(p, W["X"]["E50"], 0.1, idx)
-    Bw = Boot(Wsh)
-    pt = {k: Bw.task(Wsh, s, cmw, k) for k in JUDGE_TASKS}
-    mb = np.nanmean(np.stack([pt[k][1] for k in JUDGE_TASKS]), axis=0)
-    R["s4_shuffle_E50"] = {"per_task": {k: [pt[k][0]] + ci(pt[k][1]) for k in JUDGE_TASKS}, "mean": float(np.mean([pt[k][0] for k in JUDGE_TASKS])), "ci": ci(mb),
-                           "shuffled_success_eps_by_task": {int(k): int(sh[W["ep_task"] == k].sum()) for k in sorted(set(W["ep_task"].tolist()))}}
+    R["s4_shuffle_E50"] = shuffle_auc(out, W, fold, groups, cmw, 0, logs)
     R["s4_pass"] = bool(R["s4_shuffle_E50"]["ci"][0] <= 0.50 <= R["s4_shuffle_E50"]["ci"][1])
     R["pass_all"] = bool(R["s1_pass"] and R["s2_pass"] and R["s3_pass"] and R["s4_pass"])
     R["train_runs"] = logs
@@ -402,7 +424,8 @@ def write_md(J, T, DIFF, TR, REC, elig_r, cr):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["stop1", "main"])
+    ap.add_argument("cmd", choices=["stop1", "main", "shuffle"])
+    ap.add_argument("--seeds", nargs="+", type=int, default=[0, 1, 2])
     ap.add_argument("--out", required=True, help="학습한 가중치를 둘 폴더 (잡 로컬, 휘발)")
     a = ap.parse_args()
-    {"stop1": stop1, "main": main}[a.cmd](a)
+    {"stop1": stop1, "main": main, "shuffle": shuffle_more}[a.cmd](a)
