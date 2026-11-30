@@ -10,6 +10,7 @@
   4. [12] ECG (eval_xarm7_chunks.py = eval_xarm7.py 복제): --chunks-dir 를 주면 에피소드마다 npz 하나를 쓴다 —
      actions_norm (N×10×7, 서버 serve_ecg.py 가 응답에 넣는 정규화 공간 묶음), t_call (N, 호출 시점의 env 스텝 = 대기 10스텝 뺀 값),
      task_id, episode, success, steps. N = 그 에피소드의 infer 호출 수. 그 밖의 동작은 eval_xarm7.py 와 같다.
+     [15] 응답에 bon_scores (후보 N개의 분류기 점수)·bon_pick (고른 후보) 이 있으면 (서버 serve_bon.py --clf) 같이 저장한다. 없으면 동작 동일.
 
   source ~/hayeon/dart_xarm7/env.sh && source ~/hayeon/dart_xarm7/client_env.sh
   $LIBERO_PY ~/hayeon/dart_xarm7/eval_xarm7.py --robot XArm7 --port 9100 --task-ids 0 1 2 --trials 10 --shard 0 --nshard 5 ...
@@ -103,6 +104,7 @@ def main(args: Args) -> None:
         action_plan = collections.deque()
         t, done, frames, err = 0, False, [], None
         ep_chunks, ep_tcall = [], []
+        ep_bon, ep_pick = [], []
         while t < max_steps + args.num_steps_wait:
             try:
                 if t < args.num_steps_wait:
@@ -123,6 +125,9 @@ def main(args: Args) -> None:
                     if args.chunks_dir:
                         ep_chunks.append(np.asarray(resp["actions_norm"], np.float32))
                         ep_tcall.append(t - args.num_steps_wait)
+                        if "bon_scores" in resp:
+                            ep_bon.append(np.asarray(resp["bon_scores"], np.float32))
+                            ep_pick.append(int(resp["bon_pick"]))
                     assert len(chunk) >= args.replan_steps
                     action_plan.extend(chunk[: args.replan_steps])
                 obs, _, done, _ = env.step(action_plan.popleft().tolist())
@@ -141,7 +146,8 @@ def main(args: Args) -> None:
         if args.chunks_dir:
             np.savez(pathlib.Path(args.chunks_dir) / f"t{task_id}_ep{ep}.npz",
                      actions_norm=np.stack(ep_chunks) if ep_chunks else np.zeros((0, 10, 7), np.float32),
-                     t_call=np.asarray(ep_tcall, np.int32), task_id=task_id, episode=ep, success=bool(done), steps=rec["steps"])
+                     t_call=np.asarray(ep_tcall, np.int32), task_id=task_id, episode=ep, success=bool(done), steps=rec["steps"],
+                     **({"bon_scores": np.stack(ep_bon), "bon_pick": np.asarray(ep_pick, np.int16)} if ep_bon else {}))
         out.write(json.dumps(rec) + "\n")
         out.flush()
         logging.info("%s task %d ep %d success=%s steps=%d %.0fs", args.tag, task_id, ep, done, rec["steps"], rec["sec"])

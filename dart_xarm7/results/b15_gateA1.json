@@ -1,0 +1,38 @@
+{
+ "source": "results/b14_auc.json within_task (P10; 그 task 의 100 에피소드 5-폴드, 공통 구간, t=0.1)",
+ "threshold": 0.55,
+ "tasks": {
+  "5": {
+   "auc": 0.6261838462991712,
+   "ci": [
+    0.5665512734985629,
+    0.683069610947149
+   ],
+   "success_eps": 19,
+   "fail_eps": 81,
+   "discordant_inits": 13,
+   "inits": 50,
+   "discordant_frac": 0.26,
+   "pass": true,
+   "low_discordance_note": false
+  },
+  "7": {
+   "auc": 0.7666917965588366,
+   "ci": [
+    0.7184808678414089,
+    0.8106584373875304
+   ],
+   "success_eps": 66,
+   "fail_eps": 34,
+   "discordant_inits": 20,
+   "inits": 50,
+   "discordant_frac": 0.4,
+   "pass": true,
+   "low_discordance_note": false
+  }
+ },
+ "pass_tasks": [
+  5,
+  7
+ ]
+}
