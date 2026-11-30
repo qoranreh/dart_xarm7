@@ -186,3 +186,9 @@ STOP1 (싼 확인) → 보정 task 에서 식·w 고르기 → 보고 task 본 �
 남은 것: `git push` (로그인 노드), `/dev/shm/introai34_dart_143760` (약 16G) 는 잡을 끝낼 때 `rm -rf`.
 
 - 결과 페이지 (아티팩트, 비공개): https://claude.ai/artifact/874YsFgy3uPT1SdvTuKMCd — 판정·차이, task 별 전후, 보정 task 후보, t7 단서 (사후), STOP1 확인, 다음 단계 제안.
+
+### 11-30 18:2x 잡 정리 (사용자 지시 "Exit해줘")
+- 러너·평가 로그 묶음 (1·2단계: `logs/`, `eval/*/server.log`·`client*.log`·status, 분류기 `train_log.json`; 영상·묶음 제외) → HF `b12/logs_job143760/b12_b12g_logs_job143760.tar.gz` 1/1 크기 일치 True (111KB, 127 항목).
+- `/dev/shm/introai34_dart_143760` (16G: 환경 + θ* dart_a0.4 + 폴드별 분류기) 삭제 → `/dev/shm` 여유 13G → 28G. 잡 폴더의 임시 폴더·링크도 삭제. 홈 18G, `~/b12_tmp_ckpts` 없음.
+- 휘발된 것: θ* `dart_a0.4` (HF 에 없음 — 같은 입력으로 다시 합성하면 비트 동일, 22분; 파일별 sha256 은 `results/b12g_theta_sha256.txt`), 폴드별 분류기 17개 (점수는 `results/b12_scores.npz`, 최종 분류기는 git).
+- 잡 143760 종료. 남은 일: `git push` (로그인 노드).

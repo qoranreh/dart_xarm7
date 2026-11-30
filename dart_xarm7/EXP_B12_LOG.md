@@ -233,3 +233,5 @@ XLA 가 모델 쪽 연산을 다르게 묶어 bf16 반올림이 몇 군데 달�
 남은 것: `git push` (로그인 노드), `/dev/shm/introai34_dart_143760` (약 16G) 는 잡을 끝낼 때 `rm -rf`.
 
 - 결과 페이지 (아티팩트, 비공개): https://claude.ai/artifact/JAN4Zzi59iJDpMLDkHXwE2 — 판정·주 지표, 판정에 쓴 숫자 (5-폴드·task 하나 빼기), t_call 별·노이즈 수준별 AUC, 데이터, 전체 표, STOP1, 계획과 달라진 점, 다음 단계 제안.
+
+- 11-30 18:2x: 2단계 (`EXP_B12G_LOG.md`) 까지 마친 뒤 로그 묶음 HF `b12/logs_job143760/` 백업, `/dev/shm/introai34_dart_143760` 삭제, 잡 143760 종료.
