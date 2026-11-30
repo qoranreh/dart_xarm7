@@ -1,0 +1,209 @@
+{
+ "job": "144501.ECE-util1",
+ "s3_replay": {
+  "episodes": 800,
+  "match": 800,
+  "rate": 1.0,
+  "mismatch": [],
+  "objects": {
+   "0": [
+    "pick up the black bowl between the plate and the ramekin and place it on the plate",
+    "akita_black_bowl_1",
+    "plate_1"
+   ],
+   "2": [
+    "pick up the black bowl from table center and place it on the plate",
+    "akita_black_bowl_1",
+    "plate_1"
+   ],
+   "4": [
+    "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+    "akita_black_bowl_1",
+    "plate_1"
+   ],
+   "6": [
+    "pick up the black bowl next to the cookie box and place it on the plate",
+    "akita_black_bowl_1",
+    "plate_1"
+   ],
+   "1": [
+    "pick up the black bowl next to the ramekin and place it on the plate",
+    "akita_black_bowl_1",
+    "plate_1"
+   ],
+   "3": [
+    "pick up the black bowl on the cookie box and place it on the plate",
+    "akita_black_bowl_1",
+    "plate_1"
+   ],
+   "5": [
+    "pick up the black bowl on the ramekin and place it on the plate",
+    "akita_black_bowl_1",
+    "plate_1"
+   ],
+   "7": [
+    "pick up the black bowl on the stove and place it on the plate",
+    "akita_black_bowl_1",
+    "plate_1"
+   ]
+  }
+ },
+ "s3_pass": true,
+ "s1_repro": {
+  "per_task": {
+   "0": 0.5910188221007893,
+   "4": 0.7590849924904687
+  },
+  "main": 0.6750519072956289,
+  "ref_b12": 0.6605592613706683,
+  "cached_models": 5
+ },
+ "s1_pass": false,
+ "s4_scene_look": [
+  {
+   "task_id": 0,
+   "task": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+   "bowl": "akita_black_bowl_1",
+   "plate": "plate_1",
+   "eef": [
+    -0.210999995470047,
+    -0.010999999940395355,
+    1.1740000247955322
+   ],
+   "bowl_pos": [
+    -0.06300000101327896,
+    0.20200000703334808,
+    0.8980000019073486
+   ],
+   "plate_pos": [
+    0.05299999937415123,
+    0.20499999821186066,
+    0.9020000100135803
+   ],
+   "G": [
+    0.14800000190734863,
+    0.21299999952316284,
+    -0.2759999930858612,
+    0.26499998569488525,
+    0.2160000056028366,
+    -0.2720000147819519,
+    0.0430000014603138,
+    -0.0430000014603138
+   ],
+   "R": [
+    -0.210999995470047,
+    -0.010999999940395355,
+    1.1740000247955322,
+    3.1410000324249268,
+    -0.0010000000474974513,
+    -0.08900000154972076,
+    0.0430000014603138,
+    -0.0430000014603138
+   ]
+  },
+  {
+   "task_id": 4,
+   "task": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+   "bowl": "akita_black_bowl_1",
+   "plate": "plate_1",
+   "eef": [
+    -0.20399999618530273,
+    -0.0,
+    1.1729999780654907
+   ],
+   "bowl_pos": [
+    0.08500000089406967,
+    -0.12999999523162842,
+    1.062999963760376
+   ],
+   "plate_pos": [
+    0.054999999701976776,
+    0.20999999344348907,
+    0.9020000100135803
+   ],
+   "G": [
+    0.28999999165534973,
+    -0.12999999523162842,
+    -0.10999999940395355,
+    0.2590000033378601,
+    0.20999999344348907,
+    -0.27000001072883606,
+    0.0430000014603138,
+    -0.0430000014603138
+   ],
+   "R": [
+    -0.20399999618530273,
+    -0.0,
+    1.1729999780654907,
+    3.1410000324249268,
+    -0.0,
+    -0.08900000154972076,
+    0.0430000014603138,
+    -0.0430000014603138
+   ]
+  },
+  {
+   "task_id": 7,
+   "task": "pick up the black bowl on the stove and place it on the plate",
+   "bowl": "akita_black_bowl_1",
+   "plate": "plate_1",
+   "eef": [
+    -0.21699999272823334,
+    0.01600000075995922,
+    1.1579999923706055
+   ],
+   "bowl_pos": [
+    -0.2619999945163727,
+    -0.13099999725818634,
+    0.9290000200271606
+   ],
+   "plate_pos": [
+    0.05999999865889549,
+    0.20499999821186066,
+    0.9020000100135803
+   ],
+   "G": [
+    -0.04500000178813934,
+    -0.1469999998807907,
+    -0.2290000021457672,
+    0.2770000100135803,
+    0.1889999955892563,
+    -0.25600001215934753,
+    0.0430000014603138,
+    -0.0430000014603138
+   ],
+   "R": [
+    -0.21699999272823334,
+    0.01600000075995922,
+    1.1579999923706055,
+    3.140000104904175,
+    0.0020000000949949026,
+    -0.09300000220537186,
+    0.0430000014603138,
+    -0.0430000014603138
+   ]
+  }
+ ],
+ "train_runs": [
+  {
+   "name": "repro_fold0",
+   "cached": true
+  },
+  {
+   "name": "repro_fold1",
+   "cached": true
+  },
+  {
+   "name": "repro_fold2",
+   "cached": true
+  },
+  {
+   "name": "repro_fold3",
+   "cached": true
+  },
+  {
+   "name": "repro_fold4",
+   "cached": true
+  }
+ ]
+}
