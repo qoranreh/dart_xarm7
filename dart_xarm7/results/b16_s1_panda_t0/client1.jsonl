@@ -1,0 +1,2 @@
+{"tag": "b16_s1_panda_t0", "robot": "Panda", "task_id": 0, "episode": 1, "task": "pick up the black bowl between the plate and the ramekin and place it on the plate", "success": true, "steps": 85, "sec": 28.2, "error": null}
+{"tag": "b16_s1_panda_t0", "robot": "Panda", "task_id": 0, "episode": 6, "task": "pick up the black bowl between the plate and the ramekin and place it on the plate", "success": true, "steps": 75, "sec": 25.9, "error": null}
