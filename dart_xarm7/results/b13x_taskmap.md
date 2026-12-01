@@ -24,8 +24,18 @@
 | libero_goal | t7 | turn on the stove | 50 | 100 | 80 | 98 | +18 | 비슷 |
 | libero_goal | t8 | put the bowl on the plate | 20 | 100 | 75 | 90 | +15 | 비슷 |
 | libero_goal | t9 | put the wine bottle on the rack | 20 | 95 | 0 | 5 | +5 | 낮게 남음 |
+| libero_object | t0 | pick up the alphabet soup and place it in the basket | 20 | 90 | 50 | 75 | +25 | DART 가 올림 |
+| libero_object | t1 | pick up the cream cheese and place it in the basket | 20 | 100 | 5 | 35 | +30 | DART 가 올림 |
+| libero_object | t2 | pick up the salad dressing and place it in the basket | 20 | 95 | 0 | 100 | +100 | DART 가 올림 |
+| libero_object | t3 | pick up the bbq sauce and place it in the basket | 20 | 100 | 55 | 90 | +35 | DART 가 올림 |
+| libero_object | t4 | pick up the ketchup and place it in the basket | 20 | 100 | 45 | 90 | +45 | DART 가 올림 |
+| libero_object | t5 | pick up the tomato sauce and place it in the basket | 20 | 100 | 0 | 85 | +85 | DART 가 올림 |
+| libero_object | t6 | pick up the butter and place it in the basket | 20 | 100 | 20 | 60 | +40 | DART 가 올림 |
+| libero_object | t7 | pick up the milk and place it in the basket | 20 | 100 | 35 | 95 | +60 | DART 가 올림 |
+| libero_object | t8 | pick up the chocolate pudding and place it in the basket | 20 | 100 | 80 | 95 | +15 | 비슷 |
+| libero_object | t9 | pick up the orange juice and place it in the basket | 20 | 100 | 10 | 75 | +65 | DART 가 올림 |
 
-구분별 task 수: 적응 task 1, DART 가 올림 6, 원래 됨 3, 낮게 남음 4, 비슷 6
+구분별 task 수: 적응 task 1, DART 가 올림 15, 원래 됨 3, 낮게 남음 4, 비슷 7
 
 낮게 남음 · DART 가 내림 (지시문):
 

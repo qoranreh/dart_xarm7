@@ -277,17 +277,125 @@
     "name": "DART(α*) − zero-shot",
     "verdict": "지지"
    }
+  },
+  "obj": {
+   "suite": "libero_object",
+   "tasks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "label": "Object",
+   "rows": {
+    "panda": {
+     "tag": "b13x_obj_panda",
+     "name": "θ0 · Panda",
+     "by_task": {
+      "0": 18,
+      "1": 20,
+      "2": 19,
+      "3": 20,
+      "4": 20,
+      "5": 20,
+      "6": 20,
+      "7": 20,
+      "8": 20,
+      "9": 20
+     },
+     "success": 197,
+     "n": 200,
+     "rate": 98.5,
+     "cp_lo": 95.67917180822903,
+     "cp_hi": 99.68958923784449
+    },
+    "theta0": {
+     "tag": "b13x_obj_theta0",
+     "name": "zero-shot θ0 · xArm7",
+     "by_task": {
+      "0": 10,
+      "1": 1,
+      "2": 0,
+      "3": 11,
+      "4": 9,
+      "5": 0,
+      "6": 4,
+      "7": 7,
+      "8": 16,
+      "9": 2
+     },
+     "success": 60,
+     "n": 200,
+     "rate": 30.0,
+     "cp_lo": 23.738964407544696,
+     "cp_hi": 36.86498754589988
+    },
+    "dart": {
+     "tag": "b13x_obj_dart",
+     "name": "DART θ*(α*=0.2) · xArm7",
+     "by_task": {
+      "0": 15,
+      "1": 7,
+      "2": 20,
+      "3": 18,
+      "4": 18,
+      "5": 17,
+      "6": 12,
+      "7": 19,
+      "8": 19,
+      "9": 15
+     },
+     "success": 160,
+     "n": 200,
+     "rate": 80.0,
+     "cp_lo": 73.77736354103997,
+     "cp_hi": 85.31055117842556
+    }
+   },
+   "flags": [
+    "대조군 통과"
+   ],
+   "comparison": {
+    "diff_pp": 50.0,
+    "ci_lo": 43.0,
+    "ci_hi": 57.0,
+    "only_a": 107,
+    "only_b": 7,
+    "mcnemar_p": 4.2339171301163674e-24,
+    "by_task_pp": {
+     "t0": 25.0,
+     "t1": 30.0,
+     "t2": 100.0,
+     "t3": 35.0,
+     "t4": 45.0,
+     "t5": 85.0,
+     "t6": 40.0,
+     "t7": 60.0,
+     "t8": 15.0,
+     "t9": 65.0
+    },
+    "name": "DART(α*) − zero-shot",
+    "verdict": "지지"
+   }
   }
  },
- "generated": "2026-12-01 18:09:28",
+ "generated": "2026-12-01 19:27:07",
  "holm": {
   "inputs": {
-   "goal (표 3)": 0.040959591511636986
+   "goal (표 3)": 0.040959591511636986,
+   "Object": 4.2339171301163674e-24
   },
   "adjusted": {
+   "Object": 8.467834260232735e-24,
    "goal (표 3)": 0.040959591511636986
   },
-  "m": 1
+  "m": 2
  },
  "taskmap": [
   {
@@ -509,6 +617,116 @@
    "dart": 5,
    "diff": 5,
    "class": "낮게 남음"
+  },
+  {
+   "suite": "libero_object",
+   "task": 0,
+   "language": "pick up the alphabet soup and place it in the basket",
+   "n": 20,
+   "panda": 90,
+   "zero_shot": 50,
+   "dart": 75,
+   "diff": 25,
+   "class": "DART 가 올림"
+  },
+  {
+   "suite": "libero_object",
+   "task": 1,
+   "language": "pick up the cream cheese and place it in the basket",
+   "n": 20,
+   "panda": 100,
+   "zero_shot": 5,
+   "dart": 35,
+   "diff": 30,
+   "class": "DART 가 올림"
+  },
+  {
+   "suite": "libero_object",
+   "task": 2,
+   "language": "pick up the salad dressing and place it in the basket",
+   "n": 20,
+   "panda": 95,
+   "zero_shot": 0,
+   "dart": 100,
+   "diff": 100,
+   "class": "DART 가 올림"
+  },
+  {
+   "suite": "libero_object",
+   "task": 3,
+   "language": "pick up the bbq sauce and place it in the basket",
+   "n": 20,
+   "panda": 100,
+   "zero_shot": 55,
+   "dart": 90,
+   "diff": 35,
+   "class": "DART 가 올림"
+  },
+  {
+   "suite": "libero_object",
+   "task": 4,
+   "language": "pick up the ketchup and place it in the basket",
+   "n": 20,
+   "panda": 100,
+   "zero_shot": 45,
+   "dart": 90,
+   "diff": 45,
+   "class": "DART 가 올림"
+  },
+  {
+   "suite": "libero_object",
+   "task": 5,
+   "language": "pick up the tomato sauce and place it in the basket",
+   "n": 20,
+   "panda": 100,
+   "zero_shot": 0,
+   "dart": 85,
+   "diff": 85,
+   "class": "DART 가 올림"
+  },
+  {
+   "suite": "libero_object",
+   "task": 6,
+   "language": "pick up the butter and place it in the basket",
+   "n": 20,
+   "panda": 100,
+   "zero_shot": 20,
+   "dart": 60,
+   "diff": 40,
+   "class": "DART 가 올림"
+  },
+  {
+   "suite": "libero_object",
+   "task": 7,
+   "language": "pick up the milk and place it in the basket",
+   "n": 20,
+   "panda": 100,
+   "zero_shot": 35,
+   "dart": 95,
+   "diff": 60,
+   "class": "DART 가 올림"
+  },
+  {
+   "suite": "libero_object",
+   "task": 8,
+   "language": "pick up the chocolate pudding and place it in the basket",
+   "n": 20,
+   "panda": 100,
+   "zero_shot": 80,
+   "dart": 95,
+   "diff": 15,
+   "class": "비슷"
+  },
+  {
+   "suite": "libero_object",
+   "task": 9,
+   "language": "pick up the orange juice and place it in the basket",
+   "n": 20,
+   "panda": 100,
+   "zero_shot": 10,
+   "dart": 75,
+   "diff": 65,
+   "class": "DART 가 올림"
   }
  ]
 }

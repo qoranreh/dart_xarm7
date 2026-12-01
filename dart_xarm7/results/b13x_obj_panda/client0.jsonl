@@ -1,0 +1,40 @@
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 0, "episode": 0, "task": "pick up the alphabet soup and place it in the basket", "success": true, "steps": 139, "sec": 28.3, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 0, "episode": 5, "task": "pick up the alphabet soup and place it in the basket", "success": true, "steps": 147, "sec": 29.4, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 0, "episode": 10, "task": "pick up the alphabet soup and place it in the basket", "success": true, "steps": 170, "sec": 33.9, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 0, "episode": 15, "task": "pick up the alphabet soup and place it in the basket", "success": true, "steps": 130, "sec": 26.2, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 1, "episode": 0, "task": "pick up the cream cheese and place it in the basket", "success": true, "steps": 147, "sec": 29.1, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 1, "episode": 5, "task": "pick up the cream cheese and place it in the basket", "success": true, "steps": 155, "sec": 30.7, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 1, "episode": 10, "task": "pick up the cream cheese and place it in the basket", "success": true, "steps": 181, "sec": 35.5, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 1, "episode": 15, "task": "pick up the cream cheese and place it in the basket", "success": true, "steps": 183, "sec": 35.3, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 2, "episode": 0, "task": "pick up the salad dressing and place it in the basket", "success": true, "steps": 184, "sec": 35.9, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 2, "episode": 5, "task": "pick up the salad dressing and place it in the basket", "success": true, "steps": 125, "sec": 26.0, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 2, "episode": 10, "task": "pick up the salad dressing and place it in the basket", "success": true, "steps": 120, "sec": 25.2, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 2, "episode": 15, "task": "pick up the salad dressing and place it in the basket", "success": true, "steps": 163, "sec": 31.8, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 3, "episode": 0, "task": "pick up the bbq sauce and place it in the basket", "success": true, "steps": 126, "sec": 24.5, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 3, "episode": 5, "task": "pick up the bbq sauce and place it in the basket", "success": true, "steps": 123, "sec": 24.3, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 3, "episode": 10, "task": "pick up the bbq sauce and place it in the basket", "success": true, "steps": 116, "sec": 23.3, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 3, "episode": 15, "task": "pick up the bbq sauce and place it in the basket", "success": true, "steps": 125, "sec": 24.9, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 4, "episode": 0, "task": "pick up the ketchup and place it in the basket", "success": true, "steps": 136, "sec": 26.6, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 4, "episode": 5, "task": "pick up the ketchup and place it in the basket", "success": true, "steps": 143, "sec": 27.4, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 4, "episode": 10, "task": "pick up the ketchup and place it in the basket", "success": true, "steps": 148, "sec": 28.8, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 4, "episode": 15, "task": "pick up the ketchup and place it in the basket", "success": true, "steps": 145, "sec": 28.0, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 5, "episode": 0, "task": "pick up the tomato sauce and place it in the basket", "success": true, "steps": 135, "sec": 27.7, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 5, "episode": 5, "task": "pick up the tomato sauce and place it in the basket", "success": true, "steps": 133, "sec": 27.2, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 5, "episode": 10, "task": "pick up the tomato sauce and place it in the basket", "success": true, "steps": 122, "sec": 25.5, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 5, "episode": 15, "task": "pick up the tomato sauce and place it in the basket", "success": true, "steps": 128, "sec": 26.7, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 6, "episode": 0, "task": "pick up the butter and place it in the basket", "success": true, "steps": 154, "sec": 30.5, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 6, "episode": 5, "task": "pick up the butter and place it in the basket", "success": true, "steps": 159, "sec": 31.3, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 6, "episode": 10, "task": "pick up the butter and place it in the basket", "success": true, "steps": 182, "sec": 36.1, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 6, "episode": 15, "task": "pick up the butter and place it in the basket", "success": true, "steps": 146, "sec": 29.6, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 7, "episode": 0, "task": "pick up the milk and place it in the basket", "success": true, "steps": 137, "sec": 27.4, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 7, "episode": 5, "task": "pick up the milk and place it in the basket", "success": true, "steps": 126, "sec": 25.8, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 7, "episode": 10, "task": "pick up the milk and place it in the basket", "success": true, "steps": 136, "sec": 27.7, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 7, "episode": 15, "task": "pick up the milk and place it in the basket", "success": true, "steps": 173, "sec": 35.0, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 8, "episode": 0, "task": "pick up the chocolate pudding and place it in the basket", "success": true, "steps": 140, "sec": 27.2, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 8, "episode": 5, "task": "pick up the chocolate pudding and place it in the basket", "success": true, "steps": 150, "sec": 29.0, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 8, "episode": 10, "task": "pick up the chocolate pudding and place it in the basket", "success": true, "steps": 143, "sec": 28.1, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 8, "episode": 15, "task": "pick up the chocolate pudding and place it in the basket", "success": true, "steps": 147, "sec": 28.3, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 9, "episode": 0, "task": "pick up the orange juice and place it in the basket", "success": true, "steps": 130, "sec": 26.3, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 9, "episode": 5, "task": "pick up the orange juice and place it in the basket", "success": true, "steps": 114, "sec": 22.4, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 9, "episode": 10, "task": "pick up the orange juice and place it in the basket", "success": true, "steps": 115, "sec": 22.1, "error": null}
+{"tag": "b13x_obj_panda", "robot": "Panda", "task_id": 9, "episode": 15, "task": "pick up the orange juice and place it in the basket", "success": true, "steps": 114, "sec": 22.3, "error": null}
