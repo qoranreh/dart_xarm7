@@ -171,3 +171,5 @@
 - HF 백업 (모두 파일 수·크기 일치): `b16/videos/b16_s1_panda_t0` (1), `b16/videos/b16_cal_panda_rep1` (4), `b13x/prep_renders` (30장),
   `backup_job144501/` (README, `logs_eval_job144501.tar.gz` = `$DART_ROOT/logs` + eval 로그·b16 chunks, `b12w_work_job144501.tar` 166MB, `b14_work_job144501.tar` 209MB). HF 합계 약 60.3 GiB.
 - 올리지 않은 것: `dart_a0.2`·`dart_a0.4` (θ0 + `oneshot_tgt` 에서 공식 CPU 경로로 다시 합성 가능, HF 용량 규칙), θ0 (공개 다운로드).
+- 결과 페이지 (아티팩트): https://claude.ai/artifact/72XG1QiAhmmpcayGfPhS38 — 판정·숲 그림·표 3·task 지도·같은 시작 장면 영상 8쌍 (Goal t7·t3, Goal t9, Object t2·t1, Spatial t9, LIBERO-10 t2·t3)·시작 장면 3장.
+- 정리: `/dev/shm/introai34_dart_144501` (dart_a0.2·dart_a0.4) 삭제, 확인 예약 삭제, 잡 exit (12-01 22:4x).
