@@ -1,0 +1,7 @@
+tag=b13x_goal_panda
+cond=v0 XARM7_COLOR=white XARM7_DYNAMICS=panda
+server=serve_ckpt config=pi05_libero dir=/var/tmp/pbs.144501.ECE-util1/dart/openpi-cache/openpi-assets/checkpoints/pi05_libero
+robot=Panda suite=libero_goal tasks=1 3 5 7 trials=50 nclient=5 seed=7 videos=all (--save-all-videos) MESA_SHADER_CACHE_DIR=local
+note=양성 대조
+job=144501.ECE-util1 host=ece-agpu14 gpu=NVIDIA A100-SXM4-80GB start=2026-12-01 14:40:39
+end=2026-12-01 15:06:40 wall=1561s rc=0

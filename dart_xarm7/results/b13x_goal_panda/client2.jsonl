@@ -1,0 +1,40 @@
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 1, "episode": 2, "task": "put the bowl on the stove", "success": true, "steps": 79, "sec": 27.5, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 1, "episode": 7, "task": "put the bowl on the stove", "success": true, "steps": 79, "sec": 27.2, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 1, "episode": 12, "task": "put the bowl on the stove", "success": true, "steps": 84, "sec": 28.3, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 1, "episode": 17, "task": "put the bowl on the stove", "success": true, "steps": 78, "sec": 26.6, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 1, "episode": 22, "task": "put the bowl on the stove", "success": true, "steps": 82, "sec": 27.5, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 1, "episode": 27, "task": "put the bowl on the stove", "success": true, "steps": 86, "sec": 28.5, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 1, "episode": 32, "task": "put the bowl on the stove", "success": true, "steps": 85, "sec": 29.1, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 1, "episode": 37, "task": "put the bowl on the stove", "success": true, "steps": 86, "sec": 28.8, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 1, "episode": 42, "task": "put the bowl on the stove", "success": true, "steps": 83, "sec": 28.9, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 1, "episode": 47, "task": "put the bowl on the stove", "success": true, "steps": 86, "sec": 29.5, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 3, "episode": 2, "task": "open the top drawer and put the bowl inside", "success": true, "steps": 184, "sec": 55.1, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 3, "episode": 7, "task": "open the top drawer and put the bowl inside", "success": true, "steps": 243, "sec": 69.6, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 3, "episode": 12, "task": "open the top drawer and put the bowl inside", "success": true, "steps": 185, "sec": 56.0, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 3, "episode": 17, "task": "open the top drawer and put the bowl inside", "success": true, "steps": 185, "sec": 55.4, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 3, "episode": 22, "task": "open the top drawer and put the bowl inside", "success": true, "steps": 183, "sec": 55.6, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 3, "episode": 27, "task": "open the top drawer and put the bowl inside", "success": false, "steps": 300, "sec": 77.1, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 3, "episode": 32, "task": "open the top drawer and put the bowl inside", "success": true, "steps": 199, "sec": 60.6, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 3, "episode": 37, "task": "open the top drawer and put the bowl inside", "success": true, "steps": 180, "sec": 53.2, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 3, "episode": 42, "task": "open the top drawer and put the bowl inside", "success": true, "steps": 174, "sec": 53.1, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 3, "episode": 47, "task": "open the top drawer and put the bowl inside", "success": true, "steps": 203, "sec": 56.0, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 5, "episode": 2, "task": "push the plate to the front of the stove", "success": true, "steps": 143, "sec": 36.7, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 5, "episode": 7, "task": "push the plate to the front of the stove", "success": true, "steps": 110, "sec": 29.2, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 5, "episode": 12, "task": "push the plate to the front of the stove", "success": true, "steps": 131, "sec": 34.4, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 5, "episode": 17, "task": "push the plate to the front of the stove", "success": true, "steps": 112, "sec": 29.7, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 5, "episode": 22, "task": "push the plate to the front of the stove", "success": true, "steps": 111, "sec": 29.5, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 5, "episode": 27, "task": "push the plate to the front of the stove", "success": true, "steps": 114, "sec": 30.5, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 5, "episode": 32, "task": "push the plate to the front of the stove", "success": true, "steps": 108, "sec": 29.2, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 5, "episode": 37, "task": "push the plate to the front of the stove", "success": true, "steps": 197, "sec": 50.1, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 5, "episode": 42, "task": "push the plate to the front of the stove", "success": true, "steps": 142, "sec": 37.3, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 5, "episode": 47, "task": "push the plate to the front of the stove", "success": true, "steps": 123, "sec": 33.1, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 7, "episode": 2, "task": "turn on the stove", "success": true, "steps": 73, "sec": 22.1, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 7, "episode": 7, "task": "turn on the stove", "success": true, "steps": 77, "sec": 22.8, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 7, "episode": 12, "task": "turn on the stove", "success": true, "steps": 68, "sec": 20.6, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 7, "episode": 17, "task": "turn on the stove", "success": true, "steps": 66, "sec": 20.4, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 7, "episode": 22, "task": "turn on the stove", "success": true, "steps": 77, "sec": 22.7, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 7, "episode": 27, "task": "turn on the stove", "success": true, "steps": 77, "sec": 22.8, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 7, "episode": 32, "task": "turn on the stove", "success": true, "steps": 68, "sec": 21.3, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 7, "episode": 37, "task": "turn on the stove", "success": true, "steps": 81, "sec": 24.1, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 7, "episode": 42, "task": "turn on the stove", "success": true, "steps": 75, "sec": 22.3, "error": null}
+{"tag": "b13x_goal_panda", "robot": "Panda", "task_id": 7, "episode": 47, "task": "turn on the stove", "success": true, "steps": 82, "sec": 23.6, "error": null}

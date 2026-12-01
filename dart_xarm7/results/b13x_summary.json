@@ -1,0 +1,273 @@
+{
+ "alpha_star": "0.2",
+ "table3": {
+  "rows": {
+   "panda": {
+    "tag": "b13x_goal_panda",
+    "name": "θ0 · Panda (양성 대조)",
+    "by_task": {
+     "1": 50,
+     "3": 45,
+     "5": 49,
+     "7": 50
+    },
+    "success": 194,
+    "n": 200,
+    "rate": 97.0,
+    "cp_lo": 93.58493732949736,
+    "cp_hi": 98.89125443277963
+   },
+   "theta0": {
+    "tag": "b13x_goal_theta0",
+    "name": "zero-shot θ0 · xArm7",
+    "by_task": {
+     "1": 35,
+     "3": 3,
+     "5": 0,
+     "7": 40
+    },
+    "success": 78,
+    "n": 200,
+    "rate": 39.0,
+    "cp_lo": 32.19910621150855,
+    "cp_hi": 46.13212325450049
+   },
+   "dart": {
+    "tag": "b13x_goal_dart_main",
+    "name": "DART θ*(α*=0.2) · xArm7",
+    "by_task": {
+     "1": 35,
+     "3": 6,
+     "5": 1,
+     "7": 49
+    },
+    "success": 91,
+    "n": 200,
+    "rate": 45.5,
+    "cp_lo": 38.46130420388984,
+    "cp_hi": 52.67407524811023
+   },
+   "dart04": {
+    "tag": "b13x_goal_dart_a0.4",
+    "name": "DART θ*(α=0.4, 참고) · xArm7",
+    "by_task": {
+     "1": 36,
+     "3": 8,
+     "5": 1,
+     "7": 50
+    },
+    "success": 95,
+    "n": 200,
+    "rate": 47.5,
+    "cp_lo": 40.412003342497854,
+    "cp_hi": 54.663198252967604
+   }
+  },
+  "comparisons": {
+   "main": {
+    "diff_pp": 6.5,
+    "ci_lo": 1.0,
+    "ci_hi": 12.0,
+    "only_a": 24,
+    "only_b": 11,
+    "mcnemar_p": 0.040959591511636986,
+    "by_task_pp": {
+     "t1": 0.0,
+     "t3": 6.0,
+     "t5": 2.0,
+     "t7": 18.0
+    },
+    "name": "DART(α*) − zero-shot",
+    "a": "b13x_goal_dart_main",
+    "b": "b13x_goal_theta0",
+    "verdict": "지지"
+   },
+   "ref04": {
+    "diff_pp": 8.5,
+    "ci_lo": 2.0,
+    "ci_hi": 15.0,
+    "only_a": 31,
+    "only_b": 14,
+    "mcnemar_p": 0.016094360031274842,
+    "by_task_pp": {
+     "t1": 2.0,
+     "t3": 10.0,
+     "t5": 2.0,
+     "t7": 20.0
+    },
+    "name": "DART(0.4) − zero-shot",
+    "a": "b13x_goal_dart_a0.4",
+    "b": "b13x_goal_theta0",
+    "verdict": "지지"
+   },
+   "a_vs_04": {
+    "diff_pp": -2.0,
+    "ci_lo": -7.0,
+    "ci_hi": 3.0,
+    "only_a": 12,
+    "only_b": 16,
+    "mcnemar_p": 0.5715881884098053,
+    "by_task_pp": {
+     "t1": -2.0,
+     "t3": -4.0,
+     "t5": 0.0,
+     "t7": -2.0
+    },
+    "name": "DART(α*) − DART(0.4)",
+    "a": "b13x_goal_dart_main",
+    "b": "b13x_goal_dart_a0.4",
+    "verdict": "참고"
+   }
+  },
+  "flags": [
+   "대조군 통과"
+  ],
+  "suite_verdict": "지지",
+  "card_hypothesis": "H1"
+ },
+ "blocks": {},
+ "generated": "2026-12-01 16:55:12",
+ "holm": {
+  "inputs": {
+   "goal (표 3)": 0.040959591511636986
+  },
+  "adjusted": {
+   "goal (표 3)": 0.040959591511636986
+  },
+  "m": 1
+ },
+ "taskmap": [
+  {
+   "suite": "libero_spatial",
+   "task": 0,
+   "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+   "n": 20,
+   "panda": null,
+   "zero_shot": 30,
+   "dart": 95,
+   "diff": 65,
+   "class": "적응 task"
+  },
+  {
+   "suite": "libero_spatial",
+   "task": 1,
+   "language": "pick up the black bowl next to the ramekin and place it on the plate",
+   "n": 50,
+   "panda": 100,
+   "zero_shot": 70,
+   "dart": 98,
+   "diff": 28,
+   "class": "DART 가 올림"
+  },
+  {
+   "suite": "libero_spatial",
+   "task": 2,
+   "language": "pick up the black bowl from table center and place it on the plate",
+   "n": 20,
+   "panda": null,
+   "zero_shot": 95,
+   "dart": 100,
+   "diff": 5,
+   "class": "원래 됨"
+  },
+  {
+   "suite": "libero_spatial",
+   "task": 3,
+   "language": "pick up the black bowl on the cookie box and place it on the plate",
+   "n": 50,
+   "panda": 100,
+   "zero_shot": 58,
+   "dart": 98,
+   "diff": 40,
+   "class": "DART 가 올림"
+  },
+  {
+   "suite": "libero_spatial",
+   "task": 4,
+   "language": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+   "n": 20,
+   "panda": null,
+   "zero_shot": 40,
+   "dart": 65,
+   "diff": 25,
+   "class": "DART 가 올림"
+  },
+  {
+   "suite": "libero_spatial",
+   "task": 5,
+   "language": "pick up the black bowl on the ramekin and place it on the plate",
+   "n": 50,
+   "panda": 98,
+   "zero_shot": 16,
+   "dart": 22,
+   "diff": 6,
+   "class": "낮게 남음"
+  },
+  {
+   "suite": "libero_spatial",
+   "task": 6,
+   "language": "pick up the black bowl next to the cookie box and place it on the plate",
+   "n": 20,
+   "panda": null,
+   "zero_shot": 90,
+   "dart": 100,
+   "diff": 10,
+   "class": "원래 됨"
+  },
+  {
+   "suite": "libero_spatial",
+   "task": 7,
+   "language": "pick up the black bowl on the stove and place it on the plate",
+   "n": 50,
+   "panda": 100,
+   "zero_shot": 56,
+   "dart": 66,
+   "diff": 10,
+   "class": "비슷"
+  },
+  {
+   "suite": "libero_goal",
+   "task": 1,
+   "language": "put the bowl on the stove",
+   "n": 50,
+   "panda": 100,
+   "zero_shot": 70,
+   "dart": 70,
+   "diff": 0,
+   "class": "비슷"
+  },
+  {
+   "suite": "libero_goal",
+   "task": 3,
+   "language": "open the top drawer and put the bowl inside",
+   "n": 50,
+   "panda": 90,
+   "zero_shot": 6,
+   "dart": 12,
+   "diff": 6,
+   "class": "낮게 남음"
+  },
+  {
+   "suite": "libero_goal",
+   "task": 5,
+   "language": "push the plate to the front of the stove",
+   "n": 50,
+   "panda": 98,
+   "zero_shot": 0,
+   "dart": 2,
+   "diff": 2,
+   "class": "낮게 남음"
+  },
+  {
+   "suite": "libero_goal",
+   "task": 7,
+   "language": "turn on the stove",
+   "n": 50,
+   "panda": 100,
+   "zero_shot": 80,
+   "dart": 98,
+   "diff": 18,
+   "class": "비슷"
+  }
+ ]
+}
