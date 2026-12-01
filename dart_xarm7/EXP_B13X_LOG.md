@@ -118,3 +118,56 @@
 - obj task 별 (zero-shot → DART, /20): t0 10 → 15, t1 1 → 7, t2 0 → 20, t3 11 → 18, t4 9 → 18, t5 0 → 17, t6 4 → 12, t7 7 → 19, t8 16 → 19, t9 2 → 15. commit `4f91363`.
 - 19:27:08 블록 l10 (LIBERO-10 t0–t9) 시작: 예상 147분 (앞 블록 스텝당 0.0403s, 평균 실행 스텝/최대 0.674), 남은 walltime 2,940분.
   `b13x_l10_panda` 188/200 (94.0%; t8 "put both moka pots on the stove" 12/20 이 낮음), 2,350초 — 예상보다 느림 (Panda 만 39분). 20:06 zero-shot 시작.
+| l10 (LIBERO-10 t0–t9) | 188/200 (94.0%) | 25/200 (12.5%) | 94/200 (47.0%) | **+34.5 [+27.5, +41.0]** | 1.9e-14 | 지지 | 19:27–22:07 (예상 147분 → 160분) |
+
+- l10 task 별 (zero-shot → DART, /20): t0 0 → 13, t1 1 → 2, t2 1 → 20, **t3 1 → 0**, t4 1 → 10, t5 13 → 14, t6 0 → 5, t7 3 → 12, t8 1 → 7, t9 4 → 11.
+  wall: zero-shot 3,812초, DART 3,387초. commit `c605c10` (l10), `ebdcc61` (최종 집계). 22:07:52 STOP2 (러너 멈춤).
+- HF: 태그 17개 영상 2,500개 모두 `b13x/videos/<태그>/` (로컬 2,500 = 원격 2,500, 태그마다 크기 일치), `b13x_hf_failed.txt` 없음 (실패 0).
+
+## 6. STOP2 (2026-12-01 22:07, 잡 144501.ECE-util1)
+
+```
+[STOP 2] 확인한 것: Spatial t0 시연으로 만든 DART(α*=0.2)를 Goal 표 3 (t1·3·5·7 × 50) 과 넓히기 4블록 (task 당 20) 에서 zero-shot 과 같은 초기 상태로 짝 비교
+결과: Goal 표 3 39.0 → 45.5% = +6.5%p [+1.0, +12.0] (p 0.041) · Goal 나머지 +16.7 · Spatial 나머지 +25.0 · Object +50.0 · LIBERO-10 +34.5 (Panda 대조군 94~98.5%)
+판단: 맞음 — 예상 (H1, +5~15%p) 안이지만 CI 하한 +1.0 으로 겨우; 넓히기 블록은 예상보다 훨씬 큼 → 제안: 이 실험은 끝. 낮게 남은 6 task 는 영상으로 원인 확인
+```
+
+### 판정 (미리 정한 기준 그대로)
+- **Goal 표 3: 대조군 통과 (Panda 97.0%), DART(α*) − zero-shot +6.5%p [+1.0, +12.0], McNemar p 0.041 → 지지 → 카드 가설 H1.**
+- 넓히기: Goal 나머지 +16.7 [+8.3, +25.0] (p 5.4e-4) · Spatial 나머지 +25.0 [+10.0, +40.0] (p 0.0064) · Object +50.0 [+43.0, +57.0] (p 4.2e-24) · LIBERO-10 +34.5 [+27.5, +41.0] (p 1.9e-14) — 4블록 모두 지지, 대조군 통과.
+- Holm (Goal 표 3·Object·LIBERO-10, 3개): 0.041 · 1.3e-23 · 3.8e-14 → 모두 0.05 아래.
+- 참고: DART(0.4) − zero-shot (Goal 표 3) +8.5 [+2.0, +15.0]; α* 대 0.4 −2.0 [−7.0, +3.0] (p 0.57) → α 를 다시 고를 근거 없음.
+- 표: `results/b13x_table3.md`, `results/b13x_table4.md`, `results/b13x_taskmap.md`, `results/b13x_summary.json`.
+
+### 예상과 대조
+- 카드 예상: H1 이면 Goal 에서 ≥ +5%p·CI 하한 > 0, 크기 +5~15%p (근거 약함). → **Goal 표 3 은 예상 범위 안 (+6.5).** 단 CI 하한 +1.0·p 0.041 로 기준을 겨우 넘었다.
+- Goal 표 3 의 이득이 작은 것은 보고 task 구성 탓으로 보인다 (추정): 4개 중 t3·t5 는 두 모델 모두 바닥 (zero-shot 6%·0%, DART 12%·2%), t1 은 둘 다 70%. 이득은 거의 t7 "turn on the stove" (80 → 98%) 하나.
+  같은 Goal 의 나머지 6 task 는 +16.7 로 [13] Spatial 보고 task (+21.0 [+13.5, +28.5]) 와 비슷하다.
+- **예상과 다른 점: Object (+50.0)·LIBERO-10 (+34.5) 는 예상 (+5~15) 보다 훨씬 크다.** 두 suite 는 zero-shot 이 낮고 (30.0%·12.5%), task 가 거의 "집어서 바구니/접시에 놓기" 라 시연 (그릇 집어 접시에 놓기) 과 동작이 가깝다 (설명용 관찰, 검정 아님).
+
+### task 지도 (설명용 구분, 미리 고정) — 적응 task 1 · DART 가 올림 22 · 비슷 8 · 원래 됨 3 · 낮게 남음 6 · DART 가 내림 0
+- 적응 task (Spatial t0) 를 뺀 39 task 중 DART 가 zero-shot 보다 낮은 것은 LIBERO-10 t3 하나 (1/20 → 0/20, −5%p), 같은 것 1 (Goal t1, 35/50 둘 다), 나머지 37 은 높다.
+- 낮게 남음 6 (zero-shot → DART):
+  - Spatial t5 "pick up the black bowl on the ramekin and place it on the plate" (16 → 22%)
+  - Goal t3 "open the top drawer and put the bowl inside" (6 → 12%)
+  - Goal t5 "push the plate to the front of the stove" (0 → 2%)
+  - Goal t9 "put the wine bottle on the rack" (0 → 5%)
+  - LIBERO-10 t1 "put both the cream cheese box and the butter in the basket" (5 → 10%)
+  - LIBERO-10 t3 "put the black bowl in the bottom drawer of the cabinet and close it" (5 → 0%)
+  6개 중 4개 (Goal t3·t5·t9, LIBERO-10 t3) 가 서랍·밀기·와인병 거치처럼 시연과 다른 동작이다 (설명용 관찰).
+- Panda 도 낮은 task: LIBERO-10 t8 "put both moka pots on the stove" 60% (DART 35%). 나머지 task 의 Panda 는 90% 이상.
+
+### 계획과 달라진 점
+- 시간: 13:39 시작 → 22:07 STOP2, 약 8.5시간 (예상 14~16시간). 2단계 블록이 예상보다 빨랐다 (l10 만 예상 147분 → 160분).
+- 무효 재실행 (`_r2`) 0, errors 0. 건너뛴 블록 없음.
+- 영상: 사용자 수정대로 모든 에피소드 저장, 태그마다 HF (실패 0).
+
+### 다음 단계 제안 (실행하지 않음)
+1. 낮게 남은 6 task 영상 보기 (GPU 불필요, HF `b13x/videos/`): 실패가 다가가기·잡기·놓기 중 어디서 나는지 — 서랍·밀기 task 는 처음부터 동작이 틀리는지 확인.
+2. 서랍·밀기가 시연 동작 종류 탓인지 보려면, 시연을 하나 바꿔 (예: Goal t5 밀기 시연 한 쌍) 만든 DART 로 같은 6 task 를 재는 새 카드 — 모델이 바뀌므로 [13] 과 별도 실험.
+3. 논문 표 3 에는 Goal 표 3 (+6.5) 을 미리 정한 결과로 그대로 쓰고, 넓히기 (표 4) 는 task 당 20회의 보조 결과로 함께 보고.
+
+### 잡 정리 (12-01 22:2x)
+- HF 백업 (모두 파일 수·크기 일치): `b16/videos/b16_s1_panda_t0` (1), `b16/videos/b16_cal_panda_rep1` (4), `b13x/prep_renders` (30장),
+  `backup_job144501/` (README, `logs_eval_job144501.tar.gz` = `$DART_ROOT/logs` + eval 로그·b16 chunks, `b12w_work_job144501.tar` 166MB, `b14_work_job144501.tar` 209MB). HF 합계 약 60.3 GiB.
+- 올리지 않은 것: `dart_a0.2`·`dart_a0.4` (θ0 + `oneshot_tgt` 에서 공식 CPU 경로로 다시 합성 가능, HF 용량 규칙), θ0 (공개 다운로드).
