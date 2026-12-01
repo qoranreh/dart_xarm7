@@ -34,8 +34,18 @@
 | libero_object | t7 | pick up the milk and place it in the basket | 20 | 100 | 35 | 95 | +60 | DART 가 올림 |
 | libero_object | t8 | pick up the chocolate pudding and place it in the basket | 20 | 100 | 80 | 95 | +15 | 비슷 |
 | libero_object | t9 | pick up the orange juice and place it in the basket | 20 | 100 | 10 | 75 | +65 | DART 가 올림 |
+| libero_10 | t0 | put both the alphabet soup and the tomato sauce in the basket | 20 | 90 | 0 | 65 | +65 | DART 가 올림 |
+| libero_10 | t1 | put both the cream cheese box and the butter in the basket | 20 | 100 | 5 | 10 | +5 | 낮게 남음 |
+| libero_10 | t2 | turn on the stove and put the moka pot on it | 20 | 95 | 5 | 100 | +95 | DART 가 올림 |
+| libero_10 | t3 | put the black bowl in the bottom drawer of the cabinet and close it | 20 | 100 | 5 | 0 | -5 | 낮게 남음 |
+| libero_10 | t4 | put the white mug on the left plate and put the yellow and white mug on the right plate | 20 | 100 | 5 | 50 | +45 | DART 가 올림 |
+| libero_10 | t5 | pick up the book and place it in the back compartment of the caddy | 20 | 100 | 65 | 70 | +5 | 비슷 |
+| libero_10 | t6 | put the white mug on the plate and put the chocolate pudding to the right of the plate | 20 | 95 | 0 | 25 | +25 | DART 가 올림 |
+| libero_10 | t7 | put both the alphabet soup and the cream cheese box in the basket | 20 | 100 | 15 | 60 | +45 | DART 가 올림 |
+| libero_10 | t8 | put both moka pots on the stove | 20 | 60 | 5 | 35 | +30 | DART 가 올림 |
+| libero_10 | t9 | put the yellow and white mug in the microwave and close it | 20 | 100 | 20 | 55 | +35 | DART 가 올림 |
 
-구분별 task 수: 적응 task 1, DART 가 올림 15, 원래 됨 3, 낮게 남음 4, 비슷 7
+구분별 task 수: 적응 task 1, DART 가 올림 22, 원래 됨 3, 낮게 남음 6, 비슷 8
 
 낮게 남음 · DART 가 내림 (지시문):
 
@@ -43,3 +53,5 @@
 - libero_goal t3 (낮게 남음; zero-shot 6% → DART 12%): open the top drawer and put the bowl inside
 - libero_goal t5 (낮게 남음; zero-shot 0% → DART 2%): push the plate to the front of the stove
 - libero_goal t9 (낮게 남음; zero-shot 0% → DART 5%): put the wine bottle on the rack
+- libero_10 t1 (낮게 남음; zero-shot 5% → DART 10%): put both the cream cheese box and the butter in the basket
+- libero_10 t3 (낮게 남음; zero-shot 5% → DART 0%): put the black bowl in the bottom drawer of the cabinet and close it

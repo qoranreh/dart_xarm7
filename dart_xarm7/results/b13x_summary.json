@@ -383,19 +383,127 @@
     "name": "DART(α*) − zero-shot",
     "verdict": "지지"
    }
+  },
+  "l10": {
+   "suite": "libero_10",
+   "tasks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "label": "LIBERO-10",
+   "rows": {
+    "panda": {
+     "tag": "b13x_l10_panda",
+     "name": "θ0 · Panda",
+     "by_task": {
+      "0": 18,
+      "1": 20,
+      "2": 19,
+      "3": 20,
+      "4": 20,
+      "5": 20,
+      "6": 19,
+      "7": 20,
+      "8": 12,
+      "9": 20
+     },
+     "success": 188,
+     "n": 200,
+     "rate": 94.0,
+     "cp_lo": 89.75381686916684,
+     "cp_hi": 96.86160461065178
+    },
+    "theta0": {
+     "tag": "b13x_l10_theta0",
+     "name": "zero-shot θ0 · xArm7",
+     "by_task": {
+      "0": 0,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 1,
+      "5": 13,
+      "6": 0,
+      "7": 3,
+      "8": 1,
+      "9": 4
+     },
+     "success": 25,
+     "n": 200,
+     "rate": 12.5,
+     "cp_lo": 8.255234182858896,
+     "cp_hi": 17.897375007879944
+    },
+    "dart": {
+     "tag": "b13x_l10_dart",
+     "name": "DART θ*(α*=0.2) · xArm7",
+     "by_task": {
+      "0": 13,
+      "1": 2,
+      "2": 20,
+      "3": 0,
+      "4": 10,
+      "5": 14,
+      "6": 5,
+      "7": 12,
+      "8": 7,
+      "9": 11
+     },
+     "success": 94,
+     "n": 200,
+     "rate": 47.0,
+     "cp_lo": 39.92329411971137,
+     "cp_hi": 54.16694995885252
+    }
+   },
+   "flags": [
+    "대조군 통과"
+   ],
+   "comparison": {
+    "diff_pp": 34.5,
+    "ci_lo": 27.5,
+    "ci_hi": 41.0,
+    "only_a": 79,
+    "only_b": 10,
+    "mcnemar_p": 1.87368886800412e-14,
+    "by_task_pp": {
+     "t0": 65.0,
+     "t1": 5.0,
+     "t2": 95.0,
+     "t3": -5.0,
+     "t4": 45.0,
+     "t5": 5.0,
+     "t6": 25.0,
+     "t7": 45.0,
+     "t8": 30.0,
+     "t9": 35.0
+    },
+    "name": "DART(α*) − zero-shot",
+    "verdict": "지지"
+   }
   }
  },
- "generated": "2026-12-01 19:27:07",
+ "generated": "2026-12-01 22:07:51",
  "holm": {
   "inputs": {
    "goal (표 3)": 0.040959591511636986,
-   "Object": 4.2339171301163674e-24
+   "Object": 4.2339171301163674e-24,
+   "LIBERO-10": 1.87368886800412e-14
   },
   "adjusted": {
-   "Object": 8.467834260232735e-24,
+   "Object": 1.2701751390349102e-23,
+   "LIBERO-10": 3.74737773600824e-14,
    "goal (표 3)": 0.040959591511636986
   },
-  "m": 2
+  "m": 3
  },
  "taskmap": [
   {
@@ -726,6 +834,116 @@
    "zero_shot": 10,
    "dart": 75,
    "diff": 65,
+   "class": "DART 가 올림"
+  },
+  {
+   "suite": "libero_10",
+   "task": 0,
+   "language": "put both the alphabet soup and the tomato sauce in the basket",
+   "n": 20,
+   "panda": 90,
+   "zero_shot": 0,
+   "dart": 65,
+   "diff": 65,
+   "class": "DART 가 올림"
+  },
+  {
+   "suite": "libero_10",
+   "task": 1,
+   "language": "put both the cream cheese box and the butter in the basket",
+   "n": 20,
+   "panda": 100,
+   "zero_shot": 5,
+   "dart": 10,
+   "diff": 5,
+   "class": "낮게 남음"
+  },
+  {
+   "suite": "libero_10",
+   "task": 2,
+   "language": "turn on the stove and put the moka pot on it",
+   "n": 20,
+   "panda": 95,
+   "zero_shot": 5,
+   "dart": 100,
+   "diff": 95,
+   "class": "DART 가 올림"
+  },
+  {
+   "suite": "libero_10",
+   "task": 3,
+   "language": "put the black bowl in the bottom drawer of the cabinet and close it",
+   "n": 20,
+   "panda": 100,
+   "zero_shot": 5,
+   "dart": 0,
+   "diff": -5,
+   "class": "낮게 남음"
+  },
+  {
+   "suite": "libero_10",
+   "task": 4,
+   "language": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+   "n": 20,
+   "panda": 100,
+   "zero_shot": 5,
+   "dart": 50,
+   "diff": 45,
+   "class": "DART 가 올림"
+  },
+  {
+   "suite": "libero_10",
+   "task": 5,
+   "language": "pick up the book and place it in the back compartment of the caddy",
+   "n": 20,
+   "panda": 100,
+   "zero_shot": 65,
+   "dart": 70,
+   "diff": 5,
+   "class": "비슷"
+  },
+  {
+   "suite": "libero_10",
+   "task": 6,
+   "language": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+   "n": 20,
+   "panda": 95,
+   "zero_shot": 0,
+   "dart": 25,
+   "diff": 25,
+   "class": "DART 가 올림"
+  },
+  {
+   "suite": "libero_10",
+   "task": 7,
+   "language": "put both the alphabet soup and the cream cheese box in the basket",
+   "n": 20,
+   "panda": 100,
+   "zero_shot": 15,
+   "dart": 60,
+   "diff": 45,
+   "class": "DART 가 올림"
+  },
+  {
+   "suite": "libero_10",
+   "task": 8,
+   "language": "put both moka pots on the stove",
+   "n": 20,
+   "panda": 60,
+   "zero_shot": 5,
+   "dart": 35,
+   "diff": 30,
+   "class": "DART 가 올림"
+  },
+  {
+   "suite": "libero_10",
+   "task": 9,
+   "language": "put the yellow and white mug in the microwave and close it",
+   "n": 20,
+   "panda": 100,
+   "zero_shot": 20,
+   "dart": 55,
+   "diff": 35,
    "class": "DART 가 올림"
   }
  ]
