@@ -1,0 +1,7 @@
+tag=b16_cal_panda_rep1
+cond=v0 XARM7_COLOR=white XARM7_DYNAMICS=panda
+server=serve_ecg config=pi05_libero dir=/var/tmp/pbs.144501.ECE-util1/dart/ckpts/dart_a0.4 args=--seed 0
+client=eval_xarm7_chunks robot=Panda suite=libero_spatial tasks=0 2 4 6 trials=50 nclient=5 seed=7 videos=default(ep0) MESA_SHADER_CACHE_DIR=local
+note=보정 task, 가이던스 꺼짐 (b12_cal_dart 와 같은 경로)
+job=144501.ECE-util1 host=ece-agpu14 gpu=NVIDIA A100-SXM4-80GB start=2026-12-01 13:14:19
+end=2026-12-01 13:38:12 wall=1433s rc=0
