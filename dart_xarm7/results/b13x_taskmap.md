@@ -12,15 +12,22 @@
 | libero_spatial | t5 | pick up the black bowl on the ramekin and place it on the plate | 50 | 98 | 16 | 22 | +6 | 낮게 남음 |
 | libero_spatial | t6 | pick up the black bowl next to the cookie box and place it on the plate | 20 |  | 90 | 100 | +10 | 원래 됨 |
 | libero_spatial | t7 | pick up the black bowl on the stove and place it on the plate | 50 | 100 | 56 | 66 | +10 | 비슷 |
+| libero_goal | t0 | open the middle drawer of the cabinet | 20 | 95 | 90 | 95 | +5 | 원래 됨 |
 | libero_goal | t1 | put the bowl on the stove | 50 | 100 | 70 | 70 | +0 | 비슷 |
+| libero_goal | t2 | put the wine bottle on top of the cabinet | 20 | 100 | 60 | 95 | +35 | DART 가 올림 |
 | libero_goal | t3 | open the top drawer and put the bowl inside | 50 | 90 | 6 | 12 | +6 | 낮게 남음 |
+| libero_goal | t4 | put the bowl on top of the cabinet | 20 | 95 | 85 | 100 | +15 | 비슷 |
 | libero_goal | t5 | push the plate to the front of the stove | 50 | 98 | 0 | 2 | +2 | 낮게 남음 |
+| libero_goal | t6 | put the cream cheese in the bowl | 20 | 100 | 50 | 75 | +25 | DART 가 올림 |
 | libero_goal | t7 | turn on the stove | 50 | 100 | 80 | 98 | +18 | 비슷 |
+| libero_goal | t8 | put the bowl on the plate | 20 | 100 | 75 | 90 | +15 | 비슷 |
+| libero_goal | t9 | put the wine bottle on the rack | 20 | 95 | 0 | 5 | +5 | 낮게 남음 |
 
-구분별 task 수: 적응 task 1, DART 가 올림 3, 원래 됨 2, 낮게 남음 3, 비슷 3
+구분별 task 수: 적응 task 1, DART 가 올림 5, 원래 됨 3, 낮게 남음 4, 비슷 5
 
 낮게 남음 · DART 가 내림 (지시문):
 
 - libero_spatial t5 (낮게 남음; zero-shot 16% → DART 22%): pick up the black bowl on the ramekin and place it on the plate
 - libero_goal t3 (낮게 남음; zero-shot 6% → DART 12%): open the top drawer and put the bowl inside
 - libero_goal t5 (낮게 남음; zero-shot 0% → DART 2%): push the plate to the front of the stove
+- libero_goal t9 (낮게 남음; zero-shot 0% → DART 5%): put the wine bottle on the rack

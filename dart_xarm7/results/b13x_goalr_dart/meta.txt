@@ -1,0 +1,7 @@
+tag=b13x_goalr_dart
+cond=v0 XARM7_COLOR=white XARM7_DYNAMICS=panda
+server=serve_ckpt config=pi05_libero dir=/var/tmp/pbs.144501.ECE-util1/dart/ckpts/dart_a0.2
+robot=XArm7 suite=libero_goal tasks=0 2 4 6 8 9 trials=20 nclient=5 seed=7 videos=all (--save-all-videos) MESA_SHADER_CACHE_DIR=local
+note=블록 goalr alpha_star=0.2
+job=144501.ECE-util1 host=ece-agpu14 gpu=NVIDIA A100-SXM4-80GB start=2026-12-01 17:31:28
+end=2026-12-01 17:49:42 wall=1094s rc=0

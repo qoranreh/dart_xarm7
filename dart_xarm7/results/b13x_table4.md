@@ -2,9 +2,13 @@
 
 | 블록 | suite · task | 행 | 합계 | 평균 % (95% CI) | 표시 |
 |---|---|---|---|---|---|
+| Goal 나머지 | libero_goal t0,2,4,6,8,9 | θ0 · Panda (b13x_goalr_panda) | 117/120 | 97.5 (92.9–99.5) | 대조군 통과 |
+| Goal 나머지 | libero_goal t0,2,4,6,8,9 | zero-shot θ0 · xArm7 (b13x_goalr_theta0) | 72/120 | 60.0 (50.7–68.8) |  |
+| Goal 나머지 | libero_goal t0,2,4,6,8,9 | DART θ*(α*=0.2) · xArm7 (b13x_goalr_dart) | 92/120 | 76.7 (68.1–83.9) |  |
 
 | 블록 | DART(α*) − zero-shot %p | 짝 95% CI | A만 / B만 | McNemar p | Holm p | 판정 |
 |---|---|---|---|---|---|---|
+| Goal 나머지 | +16.7 | +8.3 ~ +25.0 | 26 / 6 | 0.000535 |  | 지지 |
 | Goal 표 3 (참고, 50회) | +6.5 | +1.0 ~ +12.0 | 24 / 11 | 0.041 | 0.041 | 지지 |
 
 Holm 보정: Goal (표 3)·Object·LIBERO-10 중 있는 검정 1개 (goal (표 3)).

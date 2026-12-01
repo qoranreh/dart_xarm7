@@ -1,0 +1,24 @@
+{"tag": "b13x_goalr_panda", "robot": "Panda", "task_id": 0, "episode": 4, "task": "open the middle drawer of the cabinet", "success": true, "steps": 116, "sec": 31.3, "error": null}
+{"tag": "b13x_goalr_panda", "robot": "Panda", "task_id": 0, "episode": 9, "task": "open the middle drawer of the cabinet", "success": true, "steps": 121, "sec": 33.2, "error": null}
+{"tag": "b13x_goalr_panda", "robot": "Panda", "task_id": 0, "episode": 14, "task": "open the middle drawer of the cabinet", "success": true, "steps": 114, "sec": 31.9, "error": null}
+{"tag": "b13x_goalr_panda", "robot": "Panda", "task_id": 0, "episode": 19, "task": "open the middle drawer of the cabinet", "success": true, "steps": 122, "sec": 32.8, "error": null}
+{"tag": "b13x_goalr_panda", "robot": "Panda", "task_id": 2, "episode": 4, "task": "put the wine bottle on top of the cabinet", "success": true, "steps": 81, "sec": 25.6, "error": null}
+{"tag": "b13x_goalr_panda", "robot": "Panda", "task_id": 2, "episode": 9, "task": "put the wine bottle on top of the cabinet", "success": true, "steps": 97, "sec": 29.7, "error": null}
+{"tag": "b13x_goalr_panda", "robot": "Panda", "task_id": 2, "episode": 14, "task": "put the wine bottle on top of the cabinet", "success": true, "steps": 87, "sec": 26.8, "error": null}
+{"tag": "b13x_goalr_panda", "robot": "Panda", "task_id": 2, "episode": 19, "task": "put the wine bottle on top of the cabinet", "success": true, "steps": 86, "sec": 26.3, "error": null}
+{"tag": "b13x_goalr_panda", "robot": "Panda", "task_id": 4, "episode": 4, "task": "put the bowl on top of the cabinet", "success": true, "steps": 89, "sec": 27.6, "error": null}
+{"tag": "b13x_goalr_panda", "robot": "Panda", "task_id": 4, "episode": 9, "task": "put the bowl on top of the cabinet", "success": true, "steps": 86, "sec": 26.3, "error": null}
+{"tag": "b13x_goalr_panda", "robot": "Panda", "task_id": 4, "episode": 14, "task": "put the bowl on top of the cabinet", "success": true, "steps": 91, "sec": 27.7, "error": null}
+{"tag": "b13x_goalr_panda", "robot": "Panda", "task_id": 4, "episode": 19, "task": "put the bowl on top of the cabinet", "success": true, "steps": 84, "sec": 26.2, "error": null}
+{"tag": "b13x_goalr_panda", "robot": "Panda", "task_id": 6, "episode": 4, "task": "put the cream cheese in the bowl", "success": true, "steps": 84, "sec": 25.1, "error": null}
+{"tag": "b13x_goalr_panda", "robot": "Panda", "task_id": 6, "episode": 9, "task": "put the cream cheese in the bowl", "success": true, "steps": 92, "sec": 26.9, "error": null}
+{"tag": "b13x_goalr_panda", "robot": "Panda", "task_id": 6, "episode": 14, "task": "put the cream cheese in the bowl", "success": true, "steps": 88, "sec": 26.6, "error": null}
+{"tag": "b13x_goalr_panda", "robot": "Panda", "task_id": 6, "episode": 19, "task": "put the cream cheese in the bowl", "success": true, "steps": 84, "sec": 24.8, "error": null}
+{"tag": "b13x_goalr_panda", "robot": "Panda", "task_id": 8, "episode": 4, "task": "put the bowl on the plate", "success": true, "steps": 80, "sec": 24.5, "error": null}
+{"tag": "b13x_goalr_panda", "robot": "Panda", "task_id": 8, "episode": 9, "task": "put the bowl on the plate", "success": true, "steps": 72, "sec": 23.2, "error": null}
+{"tag": "b13x_goalr_panda", "robot": "Panda", "task_id": 8, "episode": 14, "task": "put the bowl on the plate", "success": true, "steps": 72, "sec": 22.6, "error": null}
+{"tag": "b13x_goalr_panda", "robot": "Panda", "task_id": 8, "episode": 19, "task": "put the bowl on the plate", "success": true, "steps": 71, "sec": 23.0, "error": null}
+{"tag": "b13x_goalr_panda", "robot": "Panda", "task_id": 9, "episode": 4, "task": "put the wine bottle on the rack", "success": true, "steps": 141, "sec": 37.8, "error": null}
+{"tag": "b13x_goalr_panda", "robot": "Panda", "task_id": 9, "episode": 9, "task": "put the wine bottle on the rack", "success": true, "steps": 160, "sec": 43.3, "error": null}
+{"tag": "b13x_goalr_panda", "robot": "Panda", "task_id": 9, "episode": 14, "task": "put the wine bottle on the rack", "success": true, "steps": 142, "sec": 38.9, "error": null}
+{"tag": "b13x_goalr_panda", "robot": "Panda", "task_id": 9, "episode": 19, "task": "put the wine bottle on the rack", "success": true, "steps": 153, "sec": 40.8, "error": null}
