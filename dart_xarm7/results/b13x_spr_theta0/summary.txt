@@ -1,0 +1,1 @@
+b13x_spr_theta0 (XArm7): 25/40 = 62.5%  | t8:17/20 t9:8/20 | errors=0

@@ -211,9 +211,75 @@
     "name": "DART(α*) − zero-shot",
     "verdict": "지지"
    }
+  },
+  "spr": {
+   "suite": "libero_spatial",
+   "tasks": [
+    8,
+    9
+   ],
+   "label": "Spatial 나머지",
+   "rows": {
+    "panda": {
+     "tag": "b13x_spr_panda",
+     "name": "θ0 · Panda",
+     "by_task": {
+      "8": 20,
+      "9": 19
+     },
+     "success": 39,
+     "n": 40,
+     "rate": 97.5,
+     "cp_lo": 86.84141415172343,
+     "cp_hi": 99.93672550679098
+    },
+    "theta0": {
+     "tag": "b13x_spr_theta0",
+     "name": "zero-shot θ0 · xArm7",
+     "by_task": {
+      "8": 17,
+      "9": 8
+     },
+     "success": 25,
+     "n": 40,
+     "rate": 62.5,
+     "cp_lo": 45.80147522326109,
+     "cp_hi": 77.27372775181742
+    },
+    "dart": {
+     "tag": "b13x_spr_dart",
+     "name": "DART θ*(α*=0.2) · xArm7",
+     "by_task": {
+      "8": 20,
+      "9": 15
+     },
+     "success": 35,
+     "n": 40,
+     "rate": 87.5,
+     "cp_lo": 73.1967082638177,
+     "cp_hi": 95.81403738613832
+    }
+   },
+   "flags": [
+    "대조군 통과"
+   ],
+   "comparison": {
+    "diff_pp": 25.0,
+    "ci_lo": 10.0,
+    "ci_hi": 40.0,
+    "only_a": 11,
+    "only_b": 1,
+    "mcnemar_p": 0.00634765625,
+    "by_task_pp": {
+     "t8": 15.0,
+     "t9": 35.0
+    },
+    "name": "DART(α*) − zero-shot",
+    "verdict": "지지"
+   }
   }
  },
- "generated": "2026-12-01 17:50:02",
+ "generated": "2026-12-01 18:09:28",
  "holm": {
   "inputs": {
    "goal (표 3)": 0.040959591511636986
@@ -311,6 +377,28 @@
    "dart": 66,
    "diff": 10,
    "class": "비슷"
+  },
+  {
+   "suite": "libero_spatial",
+   "task": 8,
+   "language": "pick up the black bowl next to the plate and place it on the plate",
+   "n": 20,
+   "panda": 100,
+   "zero_shot": 85,
+   "dart": 100,
+   "diff": 15,
+   "class": "비슷"
+  },
+  {
+   "suite": "libero_spatial",
+   "task": 9,
+   "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+   "n": 20,
+   "panda": 95,
+   "zero_shot": 40,
+   "dart": 75,
+   "diff": 35,
+   "class": "DART 가 올림"
   },
   {
    "suite": "libero_goal",

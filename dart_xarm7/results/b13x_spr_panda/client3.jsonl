@@ -1,0 +1,8 @@
+{"tag": "b13x_spr_panda", "robot": "Panda", "task_id": 8, "episode": 3, "task": "pick up the black bowl next to the plate and place it on the plate", "success": true, "steps": 97, "sec": 31.6, "error": null}
+{"tag": "b13x_spr_panda", "robot": "Panda", "task_id": 8, "episode": 8, "task": "pick up the black bowl next to the plate and place it on the plate", "success": true, "steps": 98, "sec": 31.3, "error": null}
+{"tag": "b13x_spr_panda", "robot": "Panda", "task_id": 8, "episode": 13, "task": "pick up the black bowl next to the plate and place it on the plate", "success": true, "steps": 96, "sec": 31.2, "error": null}
+{"tag": "b13x_spr_panda", "robot": "Panda", "task_id": 8, "episode": 18, "task": "pick up the black bowl next to the plate and place it on the plate", "success": true, "steps": 95, "sec": 30.4, "error": null}
+{"tag": "b13x_spr_panda", "robot": "Panda", "task_id": 9, "episode": 3, "task": "pick up the black bowl on the wooden cabinet and place it on the plate", "success": true, "steps": 109, "sec": 36.5, "error": null}
+{"tag": "b13x_spr_panda", "robot": "Panda", "task_id": 9, "episode": 8, "task": "pick up the black bowl on the wooden cabinet and place it on the plate", "success": true, "steps": 164, "sec": 51.1, "error": null}
+{"tag": "b13x_spr_panda", "robot": "Panda", "task_id": 9, "episode": 13, "task": "pick up the black bowl on the wooden cabinet and place it on the plate", "success": true, "steps": 119, "sec": 37.5, "error": null}
+{"tag": "b13x_spr_panda", "robot": "Panda", "task_id": 9, "episode": 18, "task": "pick up the black bowl on the wooden cabinet and place it on the plate", "success": true, "steps": 164, "sec": 48.6, "error": null}

@@ -1,0 +1,1 @@
+b13x_spr_panda (Panda): 39/40 = 97.5%  | t8:20/20 t9:19/20 | errors=0
