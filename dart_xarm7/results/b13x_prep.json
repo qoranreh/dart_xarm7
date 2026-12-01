@@ -1,0 +1,1171 @@
+{
+ "tol": {
+  "ik_pos_m": 0.001,
+  "ik_rot_rad": 0.01,
+  "obj_m": 0.01
+ },
+ "inits": [
+  0,
+  25
+ ],
+ "suites": {
+  "libero_goal": {
+   "tasks": {
+    "0": {
+     "language": "open the middle drawer of the cabinet",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 1.418077532909197e-06,
+       "ik_rot_err": 4.0330112477950856e-07,
+       "n_free_objects": 4,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 0.0,
+       "worst_obj": "akita_black_bowl_1_joint0",
+       "max_move_panda_m": 0.07159612432224786,
+       "max_move_xarm_m": 0.07159612432224786,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 8.841336790423989e-07,
+       "ik_rot_err": 9.999013362195132e-07,
+       "n_free_objects": 4,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 1.734723475976807e-18,
+       "worst_obj": "plate_1_joint0",
+       "max_move_panda_m": 0.07159612432224786,
+       "max_move_xarm_m": 0.07159612432224786,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    },
+    "1": {
+     "language": "put the bowl on the stove",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 1.1640079827213478e-06,
+       "ik_rot_err": 3.252300016194016e-07,
+       "n_free_objects": 4,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 0.0,
+       "worst_obj": "akita_black_bowl_1_joint0",
+       "max_move_panda_m": 0.07159612432224786,
+       "max_move_xarm_m": 0.07159612432224786,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 7.86339704981519e-07,
+       "ik_rot_err": 1.4653055057915766e-06,
+       "n_free_objects": 4,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 0.0,
+       "worst_obj": "akita_black_bowl_1_joint0",
+       "max_move_panda_m": 0.07159612432224786,
+       "max_move_xarm_m": 0.07159612432224786,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    },
+    "2": {
+     "language": "put the wine bottle on top of the cabinet",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 9.527289476615192e-07,
+       "ik_rot_err": 4.2473350920170024e-07,
+       "n_free_objects": 4,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 0.0,
+       "worst_obj": "akita_black_bowl_1_joint0",
+       "max_move_panda_m": 0.07159612432224786,
+       "max_move_xarm_m": 0.07159612432224786,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 1.3159754908114207e-06,
+       "ik_rot_err": 3.1807728091143946e-07,
+       "n_free_objects": 4,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 0.0,
+       "worst_obj": "akita_black_bowl_1_joint0",
+       "max_move_panda_m": 0.07159612432224786,
+       "max_move_xarm_m": 0.07159612432224786,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    },
+    "3": {
+     "language": "open the top drawer and put the bowl inside",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 8.486146653473115e-07,
+       "ik_rot_err": 1.510194967538505e-06,
+       "n_free_objects": 4,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 0.0,
+       "worst_obj": "akita_black_bowl_1_joint0",
+       "max_move_panda_m": 0.07159612432224786,
+       "max_move_xarm_m": 0.07159612432224786,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 7.774862996650726e-07,
+       "ik_rot_err": 3.639622655449325e-06,
+       "n_free_objects": 4,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 0.0,
+       "worst_obj": "akita_black_bowl_1_joint0",
+       "max_move_panda_m": 0.07159612432224786,
+       "max_move_xarm_m": 0.07159612432224786,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    },
+    "4": {
+     "language": "put the bowl on top of the cabinet",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 6.688911077146548e-07,
+       "ik_rot_err": 6.213639036459296e-07,
+       "n_free_objects": 4,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 0.0,
+       "worst_obj": "akita_black_bowl_1_joint0",
+       "max_move_panda_m": 0.07159612432224786,
+       "max_move_xarm_m": 0.07159612432224786,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 9.279008084380992e-07,
+       "ik_rot_err": 1.2229662106662895e-06,
+       "n_free_objects": 4,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 5.421010862427522e-20,
+       "worst_obj": "akita_black_bowl_1_joint0",
+       "max_move_panda_m": 0.07159612432224786,
+       "max_move_xarm_m": 0.07159612432224786,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    },
+    "5": {
+     "language": "push the plate to the front of the stove",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 7.166179561693306e-07,
+       "ik_rot_err": 4.066851351388217e-06,
+       "n_free_objects": 4,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 0.0,
+       "worst_obj": "akita_black_bowl_1_joint0",
+       "max_move_panda_m": 0.07159612432224786,
+       "max_move_xarm_m": 0.07159612432224786,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 8.620094972065996e-07,
+       "ik_rot_err": 1.5778188832916258e-06,
+       "n_free_objects": 4,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 0.0,
+       "worst_obj": "akita_black_bowl_1_joint0",
+       "max_move_panda_m": 0.07159612432224786,
+       "max_move_xarm_m": 0.07159612432224786,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    },
+    "6": {
+     "language": "put the cream cheese in the bowl",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 1.6551482080662113e-06,
+       "ik_rot_err": 5.540808164552848e-07,
+       "n_free_objects": 4,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 0.0,
+       "worst_obj": "akita_black_bowl_1_joint0",
+       "max_move_panda_m": 0.07159612432224786,
+       "max_move_xarm_m": 0.07159612432224786,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 1.0670648241590105e-06,
+       "ik_rot_err": 3.578532157906021e-07,
+       "n_free_objects": 4,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 1.734723475976807e-18,
+       "worst_obj": "akita_black_bowl_1_joint0",
+       "max_move_panda_m": 0.07159612432224786,
+       "max_move_xarm_m": 0.07159612432224786,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    },
+    "7": {
+     "language": "turn on the stove",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 9.941934144123235e-07,
+       "ik_rot_err": 3.0574446672831655e-07,
+       "n_free_objects": 4,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 0.0,
+       "worst_obj": "akita_black_bowl_1_joint0",
+       "max_move_panda_m": 0.07159612432224786,
+       "max_move_xarm_m": 0.07159612432224786,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 1.0875317975060046e-06,
+       "ik_rot_err": 2.0109143109024007e-07,
+       "n_free_objects": 4,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 0.0,
+       "worst_obj": "akita_black_bowl_1_joint0",
+       "max_move_panda_m": 0.07159612432224786,
+       "max_move_xarm_m": 0.07159612432224786,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    },
+    "8": {
+     "language": "put the bowl on the plate",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 9.607884385161319e-07,
+       "ik_rot_err": 1.764140710642525e-06,
+       "n_free_objects": 4,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 0.0,
+       "worst_obj": "akita_black_bowl_1_joint0",
+       "max_move_panda_m": 0.07159612432224786,
+       "max_move_xarm_m": 0.07159612432224786,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 6.523687268779752e-07,
+       "ik_rot_err": 5.510053649530656e-06,
+       "n_free_objects": 4,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 4.336808689942018e-19,
+       "worst_obj": "akita_black_bowl_1_joint0",
+       "max_move_panda_m": 0.07159612432224786,
+       "max_move_xarm_m": 0.07159612432224786,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    },
+    "9": {
+     "language": "put the wine bottle on the rack",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 7.278186577621743e-07,
+       "ik_rot_err": 1.6419264887027253e-06,
+       "n_free_objects": 4,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 1.734723475976807e-18,
+       "worst_obj": "plate_1_joint0",
+       "max_move_panda_m": 0.07159612432224786,
+       "max_move_xarm_m": 0.07159612432224786,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 9.278894322499624e-07,
+       "ik_rot_err": 9.051001991058645e-07,
+       "n_free_objects": 4,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 1.734723475976807e-18,
+       "worst_obj": "akita_black_bowl_1_joint0",
+       "max_move_panda_m": 0.07159612432224786,
+       "max_move_xarm_m": 0.07159612432224786,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    }
+   },
+   "pass": true,
+   "failed_tasks": []
+  },
+  "libero_object": {
+   "tasks": {
+    "0": {
+     "language": "pick up the alphabet soup and place it in the basket",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 8.514760323076113e-07,
+       "ik_rot_err": 6.795348009409324e-07,
+       "n_free_objects": 7,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 5.979136609301385e-17,
+       "worst_obj": "tomato_sauce_1_joint0",
+       "max_move_panda_m": 0.039582352938117016,
+       "max_move_xarm_m": 0.039582352938117016,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 5.584997048546452e-07,
+       "ik_rot_err": 3.574959402854032e-06,
+       "n_free_objects": 7,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 5.003707553108401e-17,
+       "worst_obj": "milk_1_joint0",
+       "max_move_panda_m": 0.039582352938117016,
+       "max_move_xarm_m": 0.039582352938117016,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    },
+    "1": {
+     "language": "pick up the cream cheese and place it in the basket",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 9.446522946218717e-07,
+       "ik_rot_err": 3.2588840037021733e-07,
+       "n_free_objects": 7,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 5.721958498152797e-17,
+       "worst_obj": "milk_1_joint0",
+       "max_move_panda_m": 0.039582352938117016,
+       "max_move_xarm_m": 0.039582352938117016,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 9.15517208889487e-07,
+       "ik_rot_err": 5.540555397795224e-07,
+       "n_free_objects": 7,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 1.1188630228279524e-16,
+       "worst_obj": "orange_juice_1_joint0",
+       "max_move_panda_m": 0.039582352938117016,
+       "max_move_xarm_m": 0.039582352938117016,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    },
+    "2": {
+     "language": "pick up the salad dressing and place it in the basket",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 6.049425685410493e-07,
+       "ik_rot_err": 5.401799508311025e-06,
+       "n_free_objects": 7,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 9.309503074677274e-17,
+       "worst_obj": "tomato_sauce_1_joint0",
+       "max_move_panda_m": 0.039582352938117016,
+       "max_move_xarm_m": 0.039582352938117016,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 1.3578718479710875e-06,
+       "ik_rot_err": 3.6950201085932107e-07,
+       "n_free_objects": 7,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 1.0477500027681816e-16,
+       "worst_obj": "ketchup_1_joint0",
+       "max_move_panda_m": 0.039582352938117016,
+       "max_move_xarm_m": 0.039582352938117016,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    },
+    "3": {
+     "language": "pick up the bbq sauce and place it in the basket",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 9.854753152307265e-07,
+       "ik_rot_err": 9.891721007438456e-08,
+       "n_free_objects": 7,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 2.7755575615628914e-17,
+       "worst_obj": "salad_dressing_1_joint0",
+       "max_move_panda_m": 0.039582352938117016,
+       "max_move_xarm_m": 0.039582352938117016,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 7.936682501588371e-07,
+       "ik_rot_err": 8.183412988903599e-07,
+       "n_free_objects": 7,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 1.1123893155135927e-16,
+       "worst_obj": "ketchup_1_joint0",
+       "max_move_panda_m": 0.039582352938117016,
+       "max_move_xarm_m": 0.039582352938117016,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    },
+    "4": {
+     "language": "pick up the ketchup and place it in the basket",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 8.313136945227001e-07,
+       "ik_rot_err": 1.2858294728212669e-06,
+       "n_free_objects": 7,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 6.359601310784502e-17,
+       "worst_obj": "milk_1_joint0",
+       "max_move_panda_m": 0.039582352938117016,
+       "max_move_xarm_m": 0.039582352938117016,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 8.208539955910564e-07,
+       "ik_rot_err": 2.196777402067537e-06,
+       "n_free_objects": 7,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 1.4220500840710912e-16,
+       "worst_obj": "ketchup_1_joint0",
+       "max_move_panda_m": 0.039582352938117016,
+       "max_move_xarm_m": 0.039582352938117016,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    },
+    "5": {
+     "language": "pick up the tomato sauce and place it in the basket",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 1.196186273988726e-06,
+       "ik_rot_err": 3.9102509190915176e-07,
+       "n_free_objects": 7,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 9.309503074677274e-17,
+       "worst_obj": "orange_juice_1_joint0",
+       "max_move_panda_m": 0.039582352938117016,
+       "max_move_xarm_m": 0.039582352938117016,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 9.608732327599752e-07,
+       "ik_rot_err": 7.010752889466337e-07,
+       "n_free_objects": 7,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 1.193812447098184e-16,
+       "worst_obj": "orange_juice_1_joint0",
+       "max_move_panda_m": 0.039582352938117016,
+       "max_move_xarm_m": 0.039582352938117016,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    },
+    "6": {
+     "language": "pick up the butter and place it in the basket",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 7.095497442264589e-07,
+       "ik_rot_err": 1.861342012775324e-06,
+       "n_free_objects": 7,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 1.2869730969111293e-16,
+       "worst_obj": "ketchup_1_joint0",
+       "max_move_panda_m": 0.039582352938117016,
+       "max_move_xarm_m": 0.039582352938117016,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 9.812251081391877e-07,
+       "ik_rot_err": 1.1805275132379474e-06,
+       "n_free_objects": 7,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 1.7388818282700985e-16,
+       "worst_obj": "orange_juice_1_joint0",
+       "max_move_panda_m": 0.039582352938117016,
+       "max_move_xarm_m": 0.039582352938117016,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    },
+    "7": {
+     "language": "pick up the milk and place it in the basket",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 9.442882129046474e-07,
+       "ik_rot_err": 1.4299173682811632e-06,
+       "n_free_objects": 7,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 1.722188176232883e-16,
+       "worst_obj": "orange_juice_1_joint0",
+       "max_move_panda_m": 0.039582352938117016,
+       "max_move_xarm_m": 0.039582352938117016,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 8.911656592323779e-07,
+       "ik_rot_err": 6.737722087744564e-07,
+       "n_free_objects": 7,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 1.2571659638300646e-16,
+       "worst_obj": "orange_juice_1_joint0",
+       "max_move_panda_m": 0.039582352938117016,
+       "max_move_xarm_m": 0.039582352938117016,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    },
+    "8": {
+     "language": "pick up the chocolate pudding and place it in the basket",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 9.321546390997232e-07,
+       "ik_rot_err": 1.1616154248682207e-06,
+       "n_free_objects": 7,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 9.309503074677274e-17,
+       "worst_obj": "orange_juice_1_joint0",
+       "max_move_panda_m": 0.039582352938117016,
+       "max_move_xarm_m": 0.039582352938117016,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 8.07348200476912e-07,
+       "ik_rot_err": 1.1451934904355494e-06,
+       "n_free_objects": 7,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 1.0477500027681816e-16,
+       "worst_obj": "ketchup_1_joint0",
+       "max_move_panda_m": 0.039582352938117016,
+       "max_move_xarm_m": 0.039582352938117016,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    },
+    "9": {
+     "language": "pick up the orange juice and place it in the basket",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 8.385193411434269e-07,
+       "ik_rot_err": 1.944578337646554e-06,
+       "n_free_objects": 7,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 1.1857187100668868e-16,
+       "worst_obj": "ketchup_1_joint0",
+       "max_move_panda_m": 0.039582352938117016,
+       "max_move_xarm_m": 0.039582352938117016,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 7.020092706068808e-07,
+       "ik_rot_err": 4.363572088586106e-06,
+       "n_free_objects": 7,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 7.473417450352271e-17,
+       "worst_obj": "orange_juice_1_joint0",
+       "max_move_panda_m": 0.039582352938117016,
+       "max_move_xarm_m": 0.039582352938117016,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    }
+   },
+   "pass": true,
+   "failed_tasks": []
+  },
+  "libero_10": {
+   "tasks": {
+    "0": {
+     "language": "put both the alphabet soup and the tomato sauce in the basket",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 1.1640948951833422e-06,
+       "ik_rot_err": 2.0657612837773638e-07,
+       "n_free_objects": 8,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 4.765288811223201e-14,
+       "worst_obj": "alphabet_soup_1_joint0",
+       "max_move_panda_m": 0.04780797841836058,
+       "max_move_xarm_m": 0.04780797841836058,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 1.1362270553175607e-06,
+       "ik_rot_err": 4.223981613467848e-07,
+       "n_free_objects": 8,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 1.1448070069037369e-13,
+       "worst_obj": "tomato_sauce_1_joint0",
+       "max_move_panda_m": 0.04780797841836058,
+       "max_move_xarm_m": 0.04780797841836058,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    },
+    "1": {
+     "language": "put both the cream cheese box and the butter in the basket",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 9.282829188653406e-07,
+       "ik_rot_err": 9.500689889765701e-07,
+       "n_free_objects": 8,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 1.1457398824580848e-13,
+       "worst_obj": "tomato_sauce_1_joint0",
+       "max_move_panda_m": 0.04780797841836058,
+       "max_move_xarm_m": 0.04780797841836058,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 8.537079573385605e-07,
+       "ik_rot_err": 8.987883189553199e-07,
+       "n_free_objects": 8,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 1.1440398797373145e-13,
+       "worst_obj": "tomato_sauce_1_joint0",
+       "max_move_panda_m": 0.04780797841836058,
+       "max_move_xarm_m": 0.04780797841836058,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    },
+    "2": {
+     "language": "turn on the stove and put the moka pot on it",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 9.373138671794323e-07,
+       "ik_rot_err": 5.01520395446133e-07,
+       "n_free_objects": 2,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 0.0,
+       "worst_obj": "chefmate_8_frypan_1_joint0",
+       "max_move_panda_m": 0.07082931101108973,
+       "max_move_xarm_m": 0.07082931101108973,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 8.967971483206504e-07,
+       "ik_rot_err": 6.659856697742457e-07,
+       "n_free_objects": 2,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 0.0,
+       "worst_obj": "chefmate_8_frypan_1_joint0",
+       "max_move_panda_m": 0.07082931101108973,
+       "max_move_xarm_m": 0.07082931101108973,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    },
+    "3": {
+     "language": "put the black bowl in the bottom drawer of the cabinet and close it",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 9.92473048032115e-07,
+       "ik_rot_err": 6.324979009259871e-07,
+       "n_free_objects": 2,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 0.0,
+       "worst_obj": "akita_black_bowl_1_joint0",
+       "max_move_panda_m": 0.07159612432224786,
+       "max_move_xarm_m": 0.07159612432224786,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 6.573370686500824e-07,
+       "ik_rot_err": 2.6737829631145805e-06,
+       "n_free_objects": 2,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 8.673617379884035e-19,
+       "worst_obj": "akita_black_bowl_1_joint0",
+       "max_move_panda_m": 0.07159612432224786,
+       "max_move_xarm_m": 0.07159612432224786,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    },
+    "4": {
+     "language": "put the white mug on the left plate and put the yellow and white mug on the right plate",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 1.4372739436778854e-06,
+       "ik_rot_err": 5.066690071237441e-07,
+       "n_free_objects": 5,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 5.561946577567963e-17,
+       "worst_obj": "white_yellow_mug_1_joint0",
+       "max_move_panda_m": 0.045630043706993834,
+       "max_move_xarm_m": 0.045630043706993834,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 1.506717057157971e-06,
+       "ik_rot_err": 3.3427057542892415e-07,
+       "n_free_objects": 5,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 3.469446951953614e-18,
+       "worst_obj": "plate_1_joint0",
+       "max_move_panda_m": 0.045630043706993834,
+       "max_move_xarm_m": 0.045630043706993834,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    },
+    "5": {
+     "language": "pick up the book and place it in the back compartment of the caddy",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 9.893211575457077e-07,
+       "ik_rot_err": 4.865621140203641e-07,
+       "n_free_objects": 2,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 4.336808689942018e-19,
+       "worst_obj": "white_yellow_mug_1_joint0",
+       "max_move_panda_m": 0.054040157393342295,
+       "max_move_xarm_m": 0.054040157393342295,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 9.437172054766967e-07,
+       "ik_rot_err": 2.604156943351845e-07,
+       "n_free_objects": 2,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 0.0,
+       "worst_obj": "black_book_1_joint0",
+       "max_move_panda_m": 0.054040157393342295,
+       "max_move_xarm_m": 0.054040157393342295,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    },
+    "6": {
+     "language": "put the white mug on the plate and put the chocolate pudding to the right of the plate",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 9.331288036470474e-07,
+       "ik_rot_err": 2.628615917759123e-07,
+       "n_free_objects": 4,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 8.007134808947023e-16,
+       "worst_obj": "red_coffee_mug_1_joint0",
+       "max_move_panda_m": 0.045630043706993834,
+       "max_move_xarm_m": 0.045630043706993834,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 8.38653305972433e-07,
+       "ik_rot_err": 5.405599338986026e-07,
+       "n_free_objects": 4,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 7.977314096073643e-16,
+       "worst_obj": "red_coffee_mug_1_joint0",
+       "max_move_panda_m": 0.045630043706993834,
+       "max_move_xarm_m": 0.045630043706993834,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    },
+    "7": {
+     "language": "put both the alphabet soup and the cream cheese box in the basket",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 9.710693583734517e-07,
+       "ik_rot_err": 8.434740909092913e-07,
+       "n_free_objects": 5,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 1.1447024271095006e-13,
+       "worst_obj": "tomato_sauce_1_joint0",
+       "max_move_panda_m": 0.04780797841836058,
+       "max_move_xarm_m": 0.04780797841836058,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 8.923090109042458e-07,
+       "ik_rot_err": 1.024820689212701e-06,
+       "n_free_objects": 5,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 1.1440346610412264e-13,
+       "worst_obj": "tomato_sauce_1_joint0",
+       "max_move_panda_m": 0.04780797841836058,
+       "max_move_xarm_m": 0.04780797841836058,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    },
+    "8": {
+     "language": "put both moka pots on the stove",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 8.869388124118173e-07,
+       "ik_rot_err": 8.353910432617747e-07,
+       "n_free_objects": 2,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 6.938893903907228e-18,
+       "worst_obj": "moka_pot_2_joint0",
+       "max_move_panda_m": 0.0038941524609291066,
+       "max_move_xarm_m": 0.0038941524609291066,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 9.951899349264543e-07,
+       "ik_rot_err": 1.3905711803302656e-07,
+       "n_free_objects": 2,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 0.0,
+       "worst_obj": "moka_pot_1_joint0",
+       "max_move_panda_m": 0.0038941524609291066,
+       "max_move_xarm_m": 0.0038941524609291066,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    },
+    "9": {
+     "language": "put the yellow and white mug in the microwave and close it",
+     "inits": {
+      "0": {
+       "missing_joints": [],
+       "ik_pos_err": 8.603616176877081e-07,
+       "ik_rot_err": 2.85082784049763e-06,
+       "n_free_objects": 2,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 3.469446951953614e-18,
+       "worst_obj": "white_yellow_mug_1_joint0",
+       "max_move_panda_m": 0.0723975855504344,
+       "max_move_xarm_m": 0.0723975855504344,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      },
+      "25": {
+       "missing_joints": [],
+       "ik_pos_err": 7.904277187586329e-07,
+       "ik_rot_err": 1.9630663138961964e-06,
+       "n_free_objects": 2,
+       "free_objects_only_panda": [],
+       "free_objects_only_xarm": [],
+       "max_obj_diff_m": 3.878959614448864e-18,
+       "worst_obj": "white_yellow_mug_1_joint0",
+       "max_move_panda_m": 0.0723975855504344,
+       "max_move_xarm_m": 0.0723975855504344,
+       "pass_a": true,
+       "pass_b": true,
+       "pass_c": true,
+       "pass": true
+      }
+     },
+     "pass": true
+    }
+   },
+   "pass": true,
+   "failed_tasks": []
+  }
+ }
+}
