@@ -249,3 +249,4 @@ demo_5~9 를 하려면: `fetch_hdf5_demo.py` 는 `names[:5]` (demo_0~4) 만 저�
 - 이상 징후: 없음. `/dev/shm/introai34_dart_148020` 은 잡 끝에 `rm -rf` 필요.
 - 비교 영상 (사용자 요청, 신규 `oracle_compare_video.py` — npz 의 image·wrist_image 만 이어 붙임, 시뮬 재실행 없음): 위 바깥 카메라 [Panda | xArm7 rotq], 아래 손목, 글자 = 스텝·손끝 z·차이·그리퍼 명령, 스텝 36 부터 빨간 테두리.
   `results/oracle_t45/videos/t0_check/` (git 제외) = `t0_demo0_panda_vs_xarm7_rotq.mp4` (10fps), `..._slow.mp4` (3fps), `t0_demo0_close_step.png`. HF `oracle_t45/videos/t0_check/` 3/3 크기 일치.
+  보는 페이지 (아티팩트, 비공개): https://claude.ai/artifact/Vud9kAp6WWCByhaE4Y4cxL — 영상 + 스텝 33~50 z 표 (줄 누르면 그 스텝으로), 속도·1스텝 이동 버튼.
