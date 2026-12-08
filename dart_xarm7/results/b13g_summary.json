@@ -1,0 +1,1310 @@
+{
+ "params": {
+  "WIN": 40,
+  "MOVE": 0.01,
+  "OPEN_RUN": 13,
+  "OPEN_GAIN": 0.005,
+  "KEEP": 0.8
+ },
+ "episodes": [
+  {
+   "tag": "b13g_dart",
+   "task": 3,
+   "ep": 0,
+   "success": false,
+   "steps": 520,
+   "rows": 520,
+   "cat": "닫기 유지",
+   "longest": {
+    "start": 188,
+    "end": 519,
+    "len": 332,
+    "g_start": 1.0,
+    "close_frac": 0.997,
+    "open_frac": 0.003,
+    "w_start": 0.0044,
+    "w_max": 0.0045,
+    "move_cmd": 0.5031
+   },
+   "intervals": [
+    {
+     "cat": "닫기 유지",
+     "start": 149,
+     "end": 192,
+     "len": 44,
+     "g_start": 1.0,
+     "close_frac": 1.0,
+     "open_frac": 0.0,
+     "w_start": 0.0044,
+     "w_max": 0.0045,
+     "move_cmd": 0.425
+    },
+    {
+     "cat": "닫기 유지",
+     "start": 188,
+     "end": 519,
+     "len": 332,
+     "g_start": 1.0,
+     "close_frac": 0.997,
+     "open_frac": 0.003,
+     "w_start": 0.0044,
+     "w_max": 0.0045,
+     "move_cmd": 0.5031
+    }
+   ]
+  },
+  {
+   "tag": "b13g_dart",
+   "task": 3,
+   "ep": 1,
+   "success": false,
+   "steps": 520,
+   "rows": 520,
+   "cat": "닫기 유지",
+   "longest": {
+    "start": 148,
+    "end": 519,
+    "len": 372,
+    "g_start": 1.0,
+    "close_frac": 1.0,
+    "open_frac": 0.0,
+    "w_start": 0.0046,
+    "w_max": 0.0049,
+    "move_cmd": 0.3956
+   },
+   "intervals": [
+    {
+     "cat": "닫기 유지",
+     "start": 148,
+     "end": 519,
+     "len": 372,
+     "g_start": 1.0,
+     "close_frac": 1.0,
+     "open_frac": 0.0,
+     "w_start": 0.0046,
+     "w_max": 0.0049,
+     "move_cmd": 0.3956
+    }
+   ]
+  },
+  {
+   "tag": "b13g_dart",
+   "task": 3,
+   "ep": 2,
+   "success": false,
+   "steps": 520,
+   "rows": 520,
+   "cat": "닫기 유지",
+   "longest": {
+    "start": 160,
+    "end": 519,
+    "len": 360,
+    "g_start": 1.0,
+    "close_frac": 1.0,
+    "open_frac": 0.0,
+    "w_start": 0.0048,
+    "w_max": 0.0052,
+    "move_cmd": 0.3974
+   },
+   "intervals": [
+    {
+     "cat": "닫기 유지",
+     "start": 160,
+     "end": 519,
+     "len": 360,
+     "g_start": 1.0,
+     "close_frac": 1.0,
+     "open_frac": 0.0,
+     "w_start": 0.0048,
+     "w_max": 0.0052,
+     "move_cmd": 0.3974
+    }
+   ]
+  },
+  {
+   "tag": "b13g_dart",
+   "task": 3,
+   "ep": 3,
+   "success": false,
+   "steps": 520,
+   "rows": 520,
+   "cat": "닫기 유지",
+   "longest": {
+    "start": 148,
+    "end": 519,
+    "len": 372,
+    "g_start": 1.0,
+    "close_frac": 1.0,
+    "open_frac": 0.0,
+    "w_start": 0.0047,
+    "w_max": 0.0051,
+    "move_cmd": 0.3654
+   },
+   "intervals": [
+    {
+     "cat": "닫기 유지",
+     "start": 148,
+     "end": 519,
+     "len": 372,
+     "g_start": 1.0,
+     "close_frac": 1.0,
+     "open_frac": 0.0,
+     "w_start": 0.0047,
+     "w_max": 0.0051,
+     "move_cmd": 0.3654
+    }
+   ]
+  },
+  {
+   "tag": "b13g_dart",
+   "task": 3,
+   "ep": 4,
+   "success": false,
+   "steps": 520,
+   "rows": 520,
+   "cat": "닫기 유지",
+   "longest": {
+    "start": 150,
+    "end": 505,
+    "len": 356,
+    "g_start": 1.0,
+    "close_frac": 0.997,
+    "open_frac": 0.003,
+    "w_start": 0.0046,
+    "w_max": 0.0048,
+    "move_cmd": 0.3505
+   },
+   "intervals": [
+    {
+     "cat": "닫기 유지",
+     "start": 150,
+     "end": 505,
+     "len": 356,
+     "g_start": 1.0,
+     "close_frac": 0.997,
+     "open_frac": 0.003,
+     "w_start": 0.0046,
+     "w_max": 0.0048,
+     "move_cmd": 0.3505
+    }
+   ]
+  },
+  {
+   "tag": "b13g_dart",
+   "task": 4,
+   "ep": 0,
+   "success": false,
+   "steps": 520,
+   "rows": 520,
+   "cat": "닫기 유지",
+   "longest": {
+    "start": 198,
+    "end": 459,
+    "len": 262,
+    "g_start": 1.0,
+    "close_frac": 0.989,
+    "open_frac": 0.011,
+    "w_start": 0.0027,
+    "w_max": 0.0051,
+    "move_cmd": 0.2734
+   },
+   "intervals": [
+    {
+     "cat": "닫기 유지",
+     "start": 105,
+     "end": 195,
+     "len": 91,
+     "g_start": 1.0,
+     "close_frac": 0.989,
+     "open_frac": 0.011,
+     "w_start": 0.0027,
+     "w_max": 0.0029,
+     "move_cmd": 0.2139
+    },
+    {
+     "cat": "닫기 유지",
+     "start": 198,
+     "end": 459,
+     "len": 262,
+     "g_start": 1.0,
+     "close_frac": 0.989,
+     "open_frac": 0.011,
+     "w_start": 0.0027,
+     "w_max": 0.0051,
+     "move_cmd": 0.2734
+    }
+   ]
+  },
+  {
+   "tag": "b13g_dart",
+   "task": 4,
+   "ep": 1,
+   "success": true,
+   "steps": 223,
+   "rows": 224,
+   "cat": "멈춤 없음",
+   "longest": null,
+   "intervals": []
+  },
+  {
+   "tag": "b13g_dart",
+   "task": 4,
+   "ep": 2,
+   "success": false,
+   "steps": 520,
+   "rows": 520,
+   "cat": "멈춤 없음",
+   "longest": null,
+   "intervals": []
+  },
+  {
+   "tag": "b13g_dart",
+   "task": 4,
+   "ep": 3,
+   "success": true,
+   "steps": 294,
+   "rows": 295,
+   "cat": "멈춤 없음",
+   "longest": null,
+   "intervals": []
+  },
+  {
+   "tag": "b13g_dart",
+   "task": 4,
+   "ep": 4,
+   "success": true,
+   "steps": 252,
+   "rows": 253,
+   "cat": "멈춤 없음",
+   "longest": null,
+   "intervals": []
+  },
+  {
+   "tag": "b13g_dart",
+   "task": 6,
+   "ep": 0,
+   "success": true,
+   "steps": 508,
+   "rows": 509,
+   "cat": "닫기 유지",
+   "longest": {
+    "start": 118,
+    "end": 331,
+    "len": 214,
+    "g_start": 1.0,
+    "close_frac": 0.991,
+    "open_frac": 0.009,
+    "w_start": 0.0071,
+    "w_max": 0.0071,
+    "move_cmd": 0.3245
+   },
+   "intervals": [
+    {
+     "cat": "닫기 유지",
+     "start": 118,
+     "end": 331,
+     "len": 214,
+     "g_start": 1.0,
+     "close_frac": 0.991,
+     "open_frac": 0.009,
+     "w_start": 0.0071,
+     "w_max": 0.0071,
+     "move_cmd": 0.3245
+    },
+    {
+     "cat": "연 채 멈춤",
+     "start": 404,
+     "end": 481,
+     "len": 78,
+     "g_start": -1.0,
+     "close_frac": 0.064,
+     "open_frac": 0.936,
+     "w_start": 0.0439,
+     "w_max": 0.0444,
+     "move_cmd": 0.4053
+    }
+   ]
+  },
+  {
+   "tag": "b13g_dart",
+   "task": 6,
+   "ep": 1,
+   "success": false,
+   "steps": 520,
+   "rows": 520,
+   "cat": "닫기 유지",
+   "longest": {
+    "start": 157,
+    "end": 519,
+    "len": 363,
+    "g_start": 1.0,
+    "close_frac": 1.0,
+    "open_frac": 0.0,
+    "w_start": 0.0067,
+    "w_max": 0.0067,
+    "move_cmd": 0.4051
+   },
+   "intervals": [
+    {
+     "cat": "닫기 유지",
+     "start": 117,
+     "end": 165,
+     "len": 49,
+     "g_start": 1.0,
+     "close_frac": 1.0,
+     "open_frac": 0.0,
+     "w_start": 0.007,
+     "w_max": 0.007,
+     "move_cmd": 0.333
+    },
+    {
+     "cat": "닫기 유지",
+     "start": 157,
+     "end": 519,
+     "len": 363,
+     "g_start": 1.0,
+     "close_frac": 1.0,
+     "open_frac": 0.0,
+     "w_start": 0.0067,
+     "w_max": 0.0067,
+     "move_cmd": 0.4051
+    }
+   ]
+  },
+  {
+   "tag": "b13g_dart",
+   "task": 6,
+   "ep": 2,
+   "success": false,
+   "steps": 520,
+   "rows": 520,
+   "cat": "닫기 유지",
+   "longest": {
+    "start": 138,
+    "end": 468,
+    "len": 331,
+    "g_start": 1.0,
+    "close_frac": 1.0,
+    "open_frac": 0.0,
+    "w_start": 0.0067,
+    "w_max": 0.0067,
+    "move_cmd": 0.426
+   },
+   "intervals": [
+    {
+     "cat": "닫기 유지",
+     "start": 138,
+     "end": 468,
+     "len": 331,
+     "g_start": 1.0,
+     "close_frac": 1.0,
+     "open_frac": 0.0,
+     "w_start": 0.0067,
+     "w_max": 0.0067,
+     "move_cmd": 0.426
+    },
+    {
+     "cat": "닫기 유지",
+     "start": 454,
+     "end": 494,
+     "len": 41,
+     "g_start": 1.0,
+     "close_frac": 0.902,
+     "open_frac": 0.098,
+     "w_start": 0.0032,
+     "w_max": 0.0042,
+     "move_cmd": 0.4016
+    },
+    {
+     "cat": "닫기 유지",
+     "start": 460,
+     "end": 519,
+     "len": 60,
+     "g_start": 1.0,
+     "close_frac": 0.883,
+     "open_frac": 0.117,
+     "w_start": 0.0031,
+     "w_max": 0.0058,
+     "move_cmd": 0.3576
+    }
+   ]
+  },
+  {
+   "tag": "b13g_dart",
+   "task": 6,
+   "ep": 3,
+   "success": true,
+   "steps": 436,
+   "rows": 437,
+   "cat": "연 채 멈춤",
+   "longest": {
+    "start": 274,
+    "end": 409,
+    "len": 136,
+    "g_start": -1.0,
+    "close_frac": 0.037,
+    "open_frac": 0.963,
+    "w_start": 0.0439,
+    "w_max": 0.0446,
+    "move_cmd": 0.5123
+   },
+   "intervals": [
+    {
+     "cat": "닫기 유지",
+     "start": 114,
+     "end": 203,
+     "len": 90,
+     "g_start": 1.0,
+     "close_frac": 0.956,
+     "open_frac": 0.044,
+     "w_start": 0.0066,
+     "w_max": 0.0114,
+     "move_cmd": 0.3038
+    },
+    {
+     "cat": "연 채 멈춤",
+     "start": 274,
+     "end": 409,
+     "len": 136,
+     "g_start": -1.0,
+     "close_frac": 0.037,
+     "open_frac": 0.963,
+     "w_start": 0.0439,
+     "w_max": 0.0446,
+     "move_cmd": 0.5123
+    }
+   ]
+  },
+  {
+   "tag": "b13g_dart",
+   "task": 6,
+   "ep": 4,
+   "success": false,
+   "steps": 520,
+   "rows": 520,
+   "cat": "닫기 유지",
+   "longest": {
+    "start": 110,
+    "end": 349,
+    "len": 240,
+    "g_start": 1.0,
+    "close_frac": 0.963,
+    "open_frac": 0.037,
+    "w_start": 0.0069,
+    "w_max": 0.0157,
+    "move_cmd": 0.3316
+   },
+   "intervals": [
+    {
+     "cat": "닫기 유지",
+     "start": 110,
+     "end": 349,
+     "len": 240,
+     "g_start": 1.0,
+     "close_frac": 0.963,
+     "open_frac": 0.037,
+     "w_start": 0.0069,
+     "w_max": 0.0157,
+     "move_cmd": 0.3316
+    },
+    {
+     "cat": "연 채 멈춤",
+     "start": 409,
+     "end": 519,
+     "len": 111,
+     "g_start": -1.0,
+     "close_frac": 0.0,
+     "open_frac": 1.0,
+     "w_start": 0.0437,
+     "w_max": 0.0446,
+     "move_cmd": 0.508
+    }
+   ]
+  },
+  {
+   "tag": "b13g_theta0",
+   "task": 3,
+   "ep": 0,
+   "success": false,
+   "steps": 520,
+   "rows": 520,
+   "cat": "닫기 유지",
+   "longest": {
+    "start": 193,
+    "end": 519,
+    "len": 327,
+    "g_start": 1.0,
+    "close_frac": 0.994,
+    "open_frac": 0.006,
+    "w_start": 0.0036,
+    "w_max": 0.004,
+    "move_cmd": 0.4849
+   },
+   "intervals": [
+    {
+     "cat": "닫기 유지",
+     "start": 179,
+     "end": 226,
+     "len": 48,
+     "g_start": 1.0,
+     "close_frac": 0.979,
+     "open_frac": 0.021,
+     "w_start": 0.0036,
+     "w_max": 0.0039,
+     "move_cmd": 0.4137
+    },
+    {
+     "cat": "닫기 유지",
+     "start": 193,
+     "end": 519,
+     "len": 327,
+     "g_start": 1.0,
+     "close_frac": 0.994,
+     "open_frac": 0.006,
+     "w_start": 0.0036,
+     "w_max": 0.004,
+     "move_cmd": 0.4849
+    }
+   ]
+  },
+  {
+   "tag": "b13g_theta0",
+   "task": 3,
+   "ep": 1,
+   "success": false,
+   "steps": 520,
+   "rows": 520,
+   "cat": "닫기 유지",
+   "longest": {
+    "start": 153,
+    "end": 348,
+    "len": 196,
+    "g_start": 1.0,
+    "close_frac": 0.995,
+    "open_frac": 0.005,
+    "w_start": 0.0044,
+    "w_max": 0.0045,
+    "move_cmd": 0.3354
+   },
+   "intervals": [
+    {
+     "cat": "닫기 유지",
+     "start": 153,
+     "end": 348,
+     "len": 196,
+     "g_start": 1.0,
+     "close_frac": 0.995,
+     "open_frac": 0.005,
+     "w_start": 0.0044,
+     "w_max": 0.0045,
+     "move_cmd": 0.3354
+    },
+    {
+     "cat": "닫기 유지",
+     "start": 310,
+     "end": 368,
+     "len": 59,
+     "g_start": 1.0,
+     "close_frac": 0.966,
+     "open_frac": 0.034,
+     "w_start": 0.0035,
+     "w_max": 0.0039,
+     "move_cmd": 0.3093
+    },
+    {
+     "cat": "닫기 유지",
+     "start": 336,
+     "end": 469,
+     "len": 134,
+     "g_start": 1.0,
+     "close_frac": 0.955,
+     "open_frac": 0.045,
+     "w_start": 0.0037,
+     "w_max": 0.0041,
+     "move_cmd": 0.332
+    },
+    {
+     "cat": "닫기 유지",
+     "start": 471,
+     "end": 519,
+     "len": 49,
+     "g_start": 1.0,
+     "close_frac": 0.857,
+     "open_frac": 0.143,
+     "w_start": 0.0038,
+     "w_max": 0.0048,
+     "move_cmd": 0.2557
+    }
+   ]
+  },
+  {
+   "tag": "b13g_theta0",
+   "task": 3,
+   "ep": 2,
+   "success": false,
+   "steps": 520,
+   "rows": 520,
+   "cat": "닫기 유지",
+   "longest": {
+    "start": 183,
+    "end": 451,
+    "len": 269,
+    "g_start": 1.0,
+    "close_frac": 1.0,
+    "open_frac": 0.0,
+    "w_start": 0.0045,
+    "w_max": 0.0045,
+    "move_cmd": 0.4159
+   },
+   "intervals": [
+    {
+     "cat": "닫기 유지",
+     "start": 183,
+     "end": 451,
+     "len": 269,
+     "g_start": 1.0,
+     "close_frac": 1.0,
+     "open_frac": 0.0,
+     "w_start": 0.0045,
+     "w_max": 0.0045,
+     "move_cmd": 0.4159
+    },
+    {
+     "cat": "닫기 유지",
+     "start": 431,
+     "end": 519,
+     "len": 89,
+     "g_start": 1.0,
+     "close_frac": 1.0,
+     "open_frac": 0.0,
+     "w_start": 0.0038,
+     "w_max": 0.0038,
+     "move_cmd": 0.463
+    }
+   ]
+  },
+  {
+   "tag": "b13g_theta0",
+   "task": 3,
+   "ep": 3,
+   "success": false,
+   "steps": 520,
+   "rows": 520,
+   "cat": "닫기 유지",
+   "longest": {
+    "start": 153,
+    "end": 435,
+    "len": 283,
+    "g_start": 1.0,
+    "close_frac": 1.0,
+    "open_frac": 0.0,
+    "w_start": 0.0047,
+    "w_max": 0.0049,
+    "move_cmd": 0.3278
+   },
+   "intervals": [
+    {
+     "cat": "닫기 유지",
+     "start": 153,
+     "end": 435,
+     "len": 283,
+     "g_start": 1.0,
+     "close_frac": 1.0,
+     "open_frac": 0.0,
+     "w_start": 0.0047,
+     "w_max": 0.0049,
+     "move_cmd": 0.3278
+    },
+    {
+     "cat": "부호 흔들림",
+     "start": 441,
+     "end": 482,
+     "len": 42,
+     "g_start": 1.0,
+     "close_frac": 0.762,
+     "open_frac": 0.238,
+     "w_start": 0.0052,
+     "w_max": 0.0366,
+     "move_cmd": 0.3398
+    }
+   ]
+  },
+  {
+   "tag": "b13g_theta0",
+   "task": 3,
+   "ep": 4,
+   "success": true,
+   "steps": 412,
+   "rows": 413,
+   "cat": "닫기 유지",
+   "longest": {
+    "start": 171,
+    "end": 356,
+    "len": 186,
+    "g_start": 1.0,
+    "close_frac": 0.914,
+    "open_frac": 0.086,
+    "w_start": 0.0039,
+    "w_max": 0.0208,
+    "move_cmd": 0.3859
+   },
+   "intervals": [
+    {
+     "cat": "닫기 유지",
+     "start": 171,
+     "end": 356,
+     "len": 186,
+     "g_start": 1.0,
+     "close_frac": 0.914,
+     "open_frac": 0.086,
+     "w_start": 0.0039,
+     "w_max": 0.0208,
+     "move_cmd": 0.3859
+    }
+   ]
+  },
+  {
+   "tag": "b13g_theta0",
+   "task": 4,
+   "ep": 0,
+   "success": true,
+   "steps": 411,
+   "rows": 412,
+   "cat": "닫기 유지",
+   "longest": {
+    "start": 141,
+    "end": 230,
+    "len": 90,
+    "g_start": 1.0,
+    "close_frac": 0.956,
+    "open_frac": 0.044,
+    "w_start": 0.0028,
+    "w_max": 0.0031,
+    "move_cmd": 0.1711
+   },
+   "intervals": [
+    {
+     "cat": "닫기 유지",
+     "start": 141,
+     "end": 230,
+     "len": 90,
+     "g_start": 1.0,
+     "close_frac": 0.956,
+     "open_frac": 0.044,
+     "w_start": 0.0028,
+     "w_max": 0.0031,
+     "move_cmd": 0.1711
+    }
+   ]
+  },
+  {
+   "tag": "b13g_theta0",
+   "task": 4,
+   "ep": 1,
+   "success": false,
+   "steps": 520,
+   "rows": 520,
+   "cat": "닫기 유지",
+   "longest": {
+    "start": 171,
+    "end": 519,
+    "len": 349,
+    "g_start": 1.0,
+    "close_frac": 0.991,
+    "open_frac": 0.009,
+    "w_start": 0.0061,
+    "w_max": 0.0101,
+    "move_cmd": 0.2039
+   },
+   "intervals": [
+    {
+     "cat": "닫기 유지",
+     "start": 103,
+     "end": 171,
+     "len": 69,
+     "g_start": 1.0,
+     "close_frac": 1.0,
+     "open_frac": 0.0,
+     "w_start": 0.0063,
+     "w_max": 0.0063,
+     "move_cmd": 0.173
+    },
+    {
+     "cat": "닫기 유지",
+     "start": 171,
+     "end": 519,
+     "len": 349,
+     "g_start": 1.0,
+     "close_frac": 0.991,
+     "open_frac": 0.009,
+     "w_start": 0.0061,
+     "w_max": 0.0101,
+     "move_cmd": 0.2039
+    }
+   ]
+  },
+  {
+   "tag": "b13g_theta0",
+   "task": 4,
+   "ep": 2,
+   "success": false,
+   "steps": 520,
+   "rows": 520,
+   "cat": "멈춤 없음",
+   "longest": null,
+   "intervals": []
+  },
+  {
+   "tag": "b13g_theta0",
+   "task": 4,
+   "ep": 3,
+   "success": false,
+   "steps": 520,
+   "rows": 520,
+   "cat": "닫기 유지",
+   "longest": {
+    "start": 270,
+    "end": 387,
+    "len": 118,
+    "g_start": 1.0,
+    "close_frac": 1.0,
+    "open_frac": 0.0,
+    "w_start": 0.006,
+    "w_max": 0.006,
+    "move_cmd": 0.2019
+   },
+   "intervals": [
+    {
+     "cat": "닫기 유지",
+     "start": 261,
+     "end": 302,
+     "len": 42,
+     "g_start": 1.0,
+     "close_frac": 1.0,
+     "open_frac": 0.0,
+     "w_start": 0.006,
+     "w_max": 0.006,
+     "move_cmd": 0.1941
+    },
+    {
+     "cat": "닫기 유지",
+     "start": 265,
+     "end": 308,
+     "len": 44,
+     "g_start": 1.0,
+     "close_frac": 1.0,
+     "open_frac": 0.0,
+     "w_start": 0.006,
+     "w_max": 0.006,
+     "move_cmd": 0.1883
+    },
+    {
+     "cat": "닫기 유지",
+     "start": 270,
+     "end": 387,
+     "len": 118,
+     "g_start": 1.0,
+     "close_frac": 1.0,
+     "open_frac": 0.0,
+     "w_start": 0.006,
+     "w_max": 0.006,
+     "move_cmd": 0.2019
+    }
+   ]
+  },
+  {
+   "tag": "b13g_theta0",
+   "task": 4,
+   "ep": 4,
+   "success": false,
+   "steps": 520,
+   "rows": 520,
+   "cat": "닫기 유지",
+   "longest": {
+    "start": 147,
+    "end": 330,
+    "len": 184,
+    "g_start": 1.0,
+    "close_frac": 0.929,
+    "open_frac": 0.071,
+    "w_start": 0.0028,
+    "w_max": 0.0094,
+    "move_cmd": 0.1841
+   },
+   "intervals": [
+    {
+     "cat": "닫기 유지",
+     "start": 147,
+     "end": 330,
+     "len": 184,
+     "g_start": 1.0,
+     "close_frac": 0.929,
+     "open_frac": 0.071,
+     "w_start": 0.0028,
+     "w_max": 0.0094,
+     "move_cmd": 0.1841
+    }
+   ]
+  },
+  {
+   "tag": "b13g_theta0",
+   "task": 6,
+   "ep": 0,
+   "success": false,
+   "steps": 520,
+   "rows": 520,
+   "cat": "연 채 멈춤",
+   "longest": {
+    "start": 440,
+    "end": 519,
+    "len": 80,
+    "g_start": -1.0,
+    "close_frac": 0.0,
+    "open_frac": 1.0,
+    "w_start": 0.045,
+    "w_max": 0.0452,
+    "move_cmd": 0.3255
+   },
+   "intervals": [
+    {
+     "cat": "닫기 유지",
+     "start": 173,
+     "end": 235,
+     "len": 63,
+     "g_start": 1.0,
+     "close_frac": 1.0,
+     "open_frac": 0.0,
+     "w_start": 0.0055,
+     "w_max": 0.0055,
+     "move_cmd": 0.4087
+    },
+    {
+     "cat": "연 채 멈춤",
+     "start": 440,
+     "end": 519,
+     "len": 80,
+     "g_start": -1.0,
+     "close_frac": 0.0,
+     "open_frac": 1.0,
+     "w_start": 0.045,
+     "w_max": 0.0452,
+     "move_cmd": 0.3255
+    }
+   ]
+  },
+  {
+   "tag": "b13g_theta0",
+   "task": 6,
+   "ep": 1,
+   "success": false,
+   "steps": 520,
+   "rows": 520,
+   "cat": "연 채 멈춤",
+   "longest": {
+    "start": 409,
+    "end": 519,
+    "len": 111,
+    "g_start": -1.0,
+    "close_frac": 0.0,
+    "open_frac": 1.0,
+    "w_start": 0.0451,
+    "w_max": 0.0454,
+    "move_cmd": 0.2997
+   },
+   "intervals": [
+    {
+     "cat": "닫기 유지",
+     "start": 183,
+     "end": 284,
+     "len": 102,
+     "g_start": 1.0,
+     "close_frac": 1.0,
+     "open_frac": 0.0,
+     "w_start": 0.0039,
+     "w_max": 0.0039,
+     "move_cmd": 0.3416
+    },
+    {
+     "cat": "연 채 멈춤",
+     "start": 409,
+     "end": 519,
+     "len": 111,
+     "g_start": -1.0,
+     "close_frac": 0.0,
+     "open_frac": 1.0,
+     "w_start": 0.0451,
+     "w_max": 0.0454,
+     "move_cmd": 0.2997
+    }
+   ]
+  },
+  {
+   "tag": "b13g_theta0",
+   "task": 6,
+   "ep": 2,
+   "success": false,
+   "steps": 520,
+   "rows": 520,
+   "cat": "부호 흔들림",
+   "longest": {
+    "start": 89,
+    "end": 129,
+    "len": 41,
+    "g_start": 1.0,
+    "close_frac": 0.756,
+    "open_frac": 0.244,
+    "w_start": 0.0022,
+    "w_max": 0.0152,
+    "move_cmd": 0.1516
+   },
+   "intervals": [
+    {
+     "cat": "부호 흔들림",
+     "start": 89,
+     "end": 129,
+     "len": 41,
+     "g_start": 1.0,
+     "close_frac": 0.756,
+     "open_frac": 0.244,
+     "w_start": 0.0022,
+     "w_max": 0.0152,
+     "move_cmd": 0.1516
+    },
+    {
+     "cat": "연 채 멈춤",
+     "start": 479,
+     "end": 519,
+     "len": 41,
+     "g_start": -1.0,
+     "close_frac": 0.0,
+     "open_frac": 1.0,
+     "w_start": 0.0397,
+     "w_max": 0.0439,
+     "move_cmd": 0.401
+    }
+   ]
+  },
+  {
+   "tag": "b13g_theta0",
+   "task": 6,
+   "ep": 3,
+   "success": false,
+   "steps": 520,
+   "rows": 520,
+   "cat": "멈춤 없음",
+   "longest": null,
+   "intervals": []
+  },
+  {
+   "tag": "b13g_theta0",
+   "task": 6,
+   "ep": 4,
+   "success": false,
+   "steps": 520,
+   "rows": 520,
+   "cat": "연 채 멈춤",
+   "longest": {
+    "start": 385,
+    "end": 473,
+    "len": 89,
+    "g_start": -1.0,
+    "close_frac": 0.0,
+    "open_frac": 1.0,
+    "w_start": 0.0445,
+    "w_max": 0.0451,
+    "move_cmd": 0.2153
+   },
+   "intervals": [
+    {
+     "cat": "연 채 멈춤",
+     "start": 385,
+     "end": 473,
+     "len": 89,
+     "g_start": -1.0,
+     "close_frac": 0.0,
+     "open_frac": 1.0,
+     "w_start": 0.0445,
+     "w_max": 0.0451,
+     "move_cmd": 0.2153
+    },
+    {
+     "cat": "연 채 멈춤",
+     "start": 448,
+     "end": 519,
+     "len": 72,
+     "g_start": -1.0,
+     "close_frac": 0.0,
+     "open_frac": 1.0,
+     "w_start": 0.0449,
+     "w_max": 0.045,
+     "move_cmd": 0.3234
+    }
+   ]
+  },
+  {
+   "tag": "b13g_panda",
+   "task": 3,
+   "ep": 0,
+   "success": true,
+   "steps": 217,
+   "rows": 218,
+   "cat": "멈춤 없음",
+   "longest": null,
+   "intervals": []
+  },
+  {
+   "tag": "b13g_panda",
+   "task": 3,
+   "ep": 1,
+   "success": true,
+   "steps": 212,
+   "rows": 213,
+   "cat": "멈춤 없음",
+   "longest": null,
+   "intervals": []
+  },
+  {
+   "tag": "b13g_panda",
+   "task": 3,
+   "ep": 2,
+   "success": true,
+   "steps": 239,
+   "rows": 240,
+   "cat": "멈춤 없음",
+   "longest": null,
+   "intervals": []
+  },
+  {
+   "tag": "b13g_panda",
+   "task": 3,
+   "ep": 3,
+   "success": true,
+   "steps": 216,
+   "rows": 217,
+   "cat": "멈춤 없음",
+   "longest": null,
+   "intervals": []
+  },
+  {
+   "tag": "b13g_panda",
+   "task": 3,
+   "ep": 4,
+   "success": true,
+   "steps": 233,
+   "rows": 234,
+   "cat": "멈춤 없음",
+   "longest": null,
+   "intervals": []
+  },
+  {
+   "tag": "b13g_panda",
+   "task": 4,
+   "ep": 0,
+   "success": true,
+   "steps": 232,
+   "rows": 233,
+   "cat": "멈춤 없음",
+   "longest": null,
+   "intervals": []
+  },
+  {
+   "tag": "b13g_panda",
+   "task": 4,
+   "ep": 1,
+   "success": true,
+   "steps": 219,
+   "rows": 220,
+   "cat": "멈춤 없음",
+   "longest": null,
+   "intervals": []
+  },
+  {
+   "tag": "b13g_panda",
+   "task": 4,
+   "ep": 2,
+   "success": true,
+   "steps": 228,
+   "rows": 229,
+   "cat": "멈춤 없음",
+   "longest": null,
+   "intervals": []
+  },
+  {
+   "tag": "b13g_panda",
+   "task": 4,
+   "ep": 3,
+   "success": true,
+   "steps": 223,
+   "rows": 224,
+   "cat": "멈춤 없음",
+   "longest": null,
+   "intervals": []
+  },
+  {
+   "tag": "b13g_panda",
+   "task": 4,
+   "ep": 4,
+   "success": true,
+   "steps": 246,
+   "rows": 247,
+   "cat": "멈춤 없음",
+   "longest": null,
+   "intervals": []
+  },
+  {
+   "tag": "b13g_panda",
+   "task": 6,
+   "ep": 0,
+   "success": true,
+   "steps": 203,
+   "rows": 204,
+   "cat": "멈춤 없음",
+   "longest": null,
+   "intervals": []
+  },
+  {
+   "tag": "b13g_panda",
+   "task": 6,
+   "ep": 1,
+   "success": true,
+   "steps": 227,
+   "rows": 228,
+   "cat": "멈춤 없음",
+   "longest": null,
+   "intervals": []
+  },
+  {
+   "tag": "b13g_panda",
+   "task": 6,
+   "ep": 2,
+   "success": true,
+   "steps": 240,
+   "rows": 241,
+   "cat": "멈춤 없음",
+   "longest": null,
+   "intervals": []
+  },
+  {
+   "tag": "b13g_panda",
+   "task": 6,
+   "ep": 3,
+   "success": true,
+   "steps": 211,
+   "rows": 212,
+   "cat": "멈춤 없음",
+   "longest": null,
+   "intervals": []
+  },
+  {
+   "tag": "b13g_panda",
+   "task": 6,
+   "ep": 4,
+   "success": true,
+   "steps": 216,
+   "rows": 217,
+   "cat": "멈춤 없음",
+   "longest": null,
+   "intervals": []
+  }
+ ]
+}

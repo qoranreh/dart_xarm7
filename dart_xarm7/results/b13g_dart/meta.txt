@@ -1,0 +1,7 @@
+tag=b13g_dart
+cond=v0 XARM7_COLOR=white XARM7_DYNAMICS=panda
+server=serve_ckpt config=pi05_libero dir=/var/tmp/pbs.148020.ECE-util1/dart/ckpts/dart_a0.2
+robot=XArm7 suite=libero_10 tasks=3 4 6 trials=5 nclient=5 seed=7 videos=all steplogs=results/b13g_dart/steplogs MESA_SHADER_CACHE_DIR=local
+note=DART alpha_star=0.2
+job=148020.ECE-util1 host=ece-agpu7 gpu=NVIDIA A100-SXM4-80GB start=2026-12-08 21:54:23
+end=2026-12-08 22:00:42 wall=379s rc=0
