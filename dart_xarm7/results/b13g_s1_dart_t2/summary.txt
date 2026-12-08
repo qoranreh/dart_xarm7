@@ -1,0 +1,1 @@
+b13g_s1_dart_t2 (XArm7): 2/2 = 100.0%  | t2:2/2 | errors=0

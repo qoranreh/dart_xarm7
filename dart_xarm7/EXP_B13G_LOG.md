@@ -42,3 +42,24 @@
 ## 2. 준비 (θ*(α*=0.2) 는 HF 에 없음 → b13x 방식 그대로 다시 합성)
 - `run_b13x.sh` 준비 절을 따름: θ0 (GCS) + HF `oneshot_src`·`oneshot_tgt`·`dart_a0.5` (sha256 대조) → `run_dart_merge.sh 0.2` (공식 CPU) → `compare_merge.py dart_a0.5 dart_a0.2 θ0`.
 - 통과 기준: b13x 기록 (EXP_B13X_LOG.md:76) **전체 비 0.4117, cos 0.9333** 과 소수 넷째 자리까지 같음 (|차| ≤ 0.0005). b13x 의 0.5 vs 0.4 확인 (0.807·0.977) 은 dart_a0.4 를 안 쓰므로 생략.
+
+### 준비 실행 (12-08 20:50 → 21:51, `run_b13g.sh prep`)
+- 서브모듈 59s, `uv sync --python 3.11` + opencv headless 재설치 522s, HF `oneshot_src`·`oneshot_tgt`·`dart_a0.5` 각 약 6분 (sha256 23/23·20/20·24/24 일치), θ0 12G (GCS, 약 26분 — HF 받기와 겹침).
+- 합성 `run_dart_merge.sh 0.2`: 21:27 → 21:49, wall 1317s, peak RSS 44.8GiB, 4.9G, rc 0.
+- **비례 확인 (A = HF dart_a0.5, B = 새 dart_a0.2): 전체 비 0.4117, cos 0.9333** (vision 0.409/0.955, vlm 0.413/0.919, expert 0.411/0.951) — b13x 기록과 모듈별 값까지 같음 → 통과.
+- 정리: dart_a0.5·oneshot_src·oneshot_tgt 삭제 (HF 에 있음). 남긴 것 θ0, dart_a0.2. `$DART_ROOT` 28G.
+- libero venv·OSMesa 는 같은 잡에서 앞서 (oracle t0 check0 재생성 때) 만든 것 그대로: `~/venvs/dart-libero-requirements.txt`, torch 2.1.0a0+32f93b1 이미지 것.
+
+## 3. STOP1 (12-08 21:51 → 21:54, `run_b13g.sh stop1`, 태그 `b13g_s1_dart_t2`)
+DART θ*(0.2) · XArm7 · libero_10 t2 × 초기 상태 0–1, 기록·영상 켬. wall 141s.
+
+| 기준 | 결과 |
+|---|---|
+| (a) 1개 이상 성공, errors 0 | 2/2 성공, errors 0 → 통과 |
+| (b) 기록 행 수 = steps | ep0 249행 / steps 248, ep1 220행 / steps 219 — 둘 다 성공이라 +1 (1절 설명대로) → 통과 |
+| (c) 닫기 뒤 열기 5스텝 → 15스텝 안에 벌어짐 80% | ep0: 열기 묶음 [91, 199] → 스텝 99 에 43.0mm (최대 44.2mm). ep1: 열기 묶음 [90, 94] → 스텝 102 에 42.9mm (최대 44.0mm) → 통과 |
+| (d) 비례 확인 = b13x 값 | 0.4117 / 0.9333 → 통과 |
+
+- 부호 확인: 목표값 (`current_action`) 이 액션 부호를 따라 움직인 비율 1.00 (두 에피소드, 포화 제외), 범위 [−1, 1]. 부호 0 인 스텝 없음. → **−1 열기 / +1 닫기 해석이 실제 기록과 맞음.**
+- 벌어짐 (환산 qpos[0]) 범위: ep0 12.7~44.2mm, ep1 6.9~44.0mm.
+- → **STOP1 자동 통과**, 본 단계 진행.

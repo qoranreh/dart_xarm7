@@ -1,0 +1,1 @@
+{"tag": "b13g_s1_dart_t2", "robot": "XArm7", "task_id": 2, "episode": 0, "task": "turn on the stove and put the moka pot on it", "success": true, "steps": 248, "sec": 81.7, "error": null, "ik_pos_err": 9.373138671794323e-07, "xarm7_color": "white", "xarm7_dynamics": "panda"}
