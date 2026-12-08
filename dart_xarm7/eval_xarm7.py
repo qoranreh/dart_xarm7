@@ -53,6 +53,10 @@ class Args:
     results_path: str = "results.jsonl"
     video_out_path: str = "videos"
     save_all_videos: bool = False  # 2026-11-09 a5 실패 유형 분석용: True 면 ep0 만이 아니라 모든 에피소드 영상 저장 (결과·동작 무관)
+    # 2026-12-08 b13g: 폴더를 주면 에피소드마다 <tag>_t<task>_ep<ep>.jsonl 에 정책 스텝별 기록 (읽기만, 결과·동작·난수 무관). 기본 off.
+    #   한 줄 = env.step 직후: t (대기 제외 스텝 번호), chunk_first (새 chunk 의 첫 액션인지), action (정책 액션 7), grip_target (gripper.current_action),
+    #   grip_qpos (Panda 형식 2차원; xArm7 은 panda_equiv_gripper_qpos, Panda 는 obs robot0_gripper_qpos), eef_pos (obs robot0_eef_pos)
+    step_log_dir: str = ""
 
 
 def make_env(task, robot, res, seed):
@@ -96,6 +100,7 @@ def main(args: Args) -> None:
             obs = env.set_init_state(flat)
         action_plan = collections.deque()
         t, done, frames, err = 0, False, [], None
+        steplog = []
         while t < max_steps + args.num_steps_wait:
             try:
                 if t < args.num_steps_wait:
@@ -108,13 +113,22 @@ def main(args: Args) -> None:
                 wrist = image_tools.convert_to_uint8(image_tools.resize_with_pad(wrist, args.resize_size, args.resize_size))
                 if ep == 0 or args.save_all_videos:
                     frames.append(np.concatenate([img, wrist], axis=1))
+                chunk_first = not action_plan
                 if not action_plan:
                     element = {"observation/image": img, "observation/wrist_image": wrist,
                                "observation/state": X.policy_state(env, obs), "prompt": str(task.language)}
                     chunk = client.infer(element)["actions"]
                     assert len(chunk) >= args.replan_steps
                     action_plan.extend(chunk[: args.replan_steps])
-                obs, _, done, _ = env.step(action_plan.popleft().tolist())
+                act = action_plan.popleft().tolist()
+                obs, _, done, _ = env.step(act)
+                if args.step_log_dir:
+                    grip = env.env.robots[0].gripper
+                    gq = X.panda_equiv_gripper_qpos(env) if isinstance(grip, X.XArm7GripperBase) else obs["robot0_gripper_qpos"]
+                    steplog.append({"t": t - args.num_steps_wait, "chunk_first": bool(chunk_first), "action": [float(v) for v in act],
+                                    "grip_target": np.asarray(grip.current_action, dtype=float).ravel().tolist(),
+                                    "grip_qpos": np.asarray(gq, dtype=float).ravel().tolist(),
+                                    "eef_pos": np.asarray(obs["robot0_eef_pos"], dtype=float).ravel().tolist()})
                 if done:
                     break
                 t += 1
@@ -130,6 +144,10 @@ def main(args: Args) -> None:
         out.write(json.dumps(rec) + "\n")
         out.flush()
         logging.info("%s task %d ep %d success=%s steps=%d %.0fs", args.tag, task_id, ep, done, rec["steps"], rec["sec"])
+        if args.step_log_dir:
+            pathlib.Path(args.step_log_dir).mkdir(parents=True, exist_ok=True)
+            with open(pathlib.Path(args.step_log_dir) / f"{args.tag}_t{task_id}_ep{ep}.jsonl", "w") as f:
+                f.writelines(json.dumps(r) + "\n" for r in steplog)
         if (ep == 0 or args.save_all_videos) and frames:
             imageio.mimwrite(pathlib.Path(args.video_out_path) / f"{args.tag}_t{task_id}_ep{ep}_{'success' if done else 'failure'}.mp4",
                              frames, fps=10)
