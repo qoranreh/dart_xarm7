@@ -247,3 +247,5 @@ demo_5~9 를 하려면: `fetch_hdf5_demo.py` 는 `names[:5]` (demo_0~4) 만 저�
 - 그리퍼 닫는 순간 z (Panda `actions[:,6] > 0` 첫 스텝 = 36, rotq): xArm7 가 Panda 보다 높음 — 스텝 33~50 에서 +21.6 → 최대 +26.2mm (스텝 36) → +10mm 안팎 (45~48) → +4.9mm (50).
 - HF `qoranreh/dart-xarm7-oneshot` `oracle_t45/demos/` : `oracle_t0_check/demo0/` 6개 + `spatial_t0_hdf5_demo0-4.npz`, 7/7 파일 크기 일치, 0.04 GiB.
 - 이상 징후: 없음. `/dev/shm/introai34_dart_148020` 은 잡 끝에 `rm -rf` 필요.
+- 비교 영상 (사용자 요청, 신규 `oracle_compare_video.py` — npz 의 image·wrist_image 만 이어 붙임, 시뮬 재실행 없음): 위 바깥 카메라 [Panda | xArm7 rotq], 아래 손목, 글자 = 스텝·손끝 z·차이·그리퍼 명령, 스텝 36 부터 빨간 테두리.
+  `results/oracle_t45/videos/t0_check/` (git 제외) = `t0_demo0_panda_vs_xarm7_rotq.mp4` (10fps), `..._slow.mp4` (3fps), `t0_demo0_close_step.png`. HF `oracle_t45/videos/t0_check/` 3/3 크기 일치.
