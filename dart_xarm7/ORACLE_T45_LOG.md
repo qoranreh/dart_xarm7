@@ -236,3 +236,14 @@ demo_5~9 를 하려면: `fetch_hdf5_demo.py` 는 `names[:5]` (demo_0~4) 만 저�
 
 신규·수정 (9~11절): 수정 `fetch_hdf5_demo.py` (`--demos`), `run_oracle_t45.sh` (demo 블록, `ROOT`), `oracle_t45_summary.py` (demo 0~9, 한 번이라도),
 `oracle_fail_analysis.py` (`--src-root`, float64 재생, 접촉·이동 물체, 규칙·태그, 비교 영상), `oracle_viewer.py` (demo 블록) / 결과 `results/oracle_t45/{summary.*,repeat_runs.json,fail/}`.
+
+## 13. 서버에서 check0 다시 만들기 + 그리퍼 닫는 순간 z 비교 (사용자 요청, 2026-12-08, 잡 148020 ece-agpu7 A100)
+- 이유: `oracle_t0_check/demo0` 는 노트북(`~/dart_laptop`)에만 있고 서버·HF 에 없었음.
+- 환경 (최소 구성, 정책 서버·체크포인트 없음): `$DART_ROOT` → `/dev/shm/introai34_dart_148020` 링크 (/var/tmp 여유 5.2G). dart @1b23c4f + libero-view 2e8af0f 만 (37s),
+  `venvs/dart-libero` (`~/venvs/dart-libero-requirements.txt` 그대로, 342s, torch 2.1.0a0+32f93b1 이미지 것·numpy 1.22.2), OSMesa `mesalib<25` (conda solve 포함 약 25분),
+  `norm_stats.json` 1개만 GCS https 로 (1914B), 업로드용 `venvs/hf-upload` (huggingface_hub 2.6.0 만).
+- 명령: `$LIBERO_PY fetch_hdf5_demo.py --task 0` (31s) → `bash run_oracle_t45.sh check0` (v0 white/panda, MUJOCO_GL=osmesa, OMP_NUM_THREADS=6; Panda 39s, retarget 58·60s, rc 전부 0).
+- 결과 = 노트북·DEMO_PAIR.md 값과 같음: Panda 첫 성공 81 / quantile 성공·73·추종 4.01·6.01cm·5.90·17.06°·Panda 대비 1.78·3.31cm·클립 27 / none 성공·74·1.82·3.65·27 / IK 7.9e-7·6.7e-7.
+- 그리퍼 닫는 순간 z (Panda `actions[:,6] > 0` 첫 스텝 = 36, rotq): xArm7 가 Panda 보다 높음 — 스텝 33~50 에서 +21.6 → 최대 +26.2mm (스텝 36) → +10mm 안팎 (45~48) → +4.9mm (50).
+- HF `qoranreh/dart-xarm7-oneshot` `oracle_t45/demos/` : `oracle_t0_check/demo0/` 6개 + `spatial_t0_hdf5_demo0-4.npz`, 7/7 파일 크기 일치, 0.04 GiB.
+- 이상 징후: 없음. `/dev/shm/introai34_dart_148020` 은 잡 끝에 `rm -rf` 필요.
